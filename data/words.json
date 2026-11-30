@@ -1,0 +1,5716 @@
+[
+  {
+    "id": "w001",
+    "word": "gato",
+    "category": "animales"
+  },
+  {
+    "id": "w002",
+    "word": "perro",
+    "category": "animales"
+  },
+  {
+    "id": "w003",
+    "word": "sol",
+    "category": "naturaleza"
+  },
+  {
+    "id": "w004",
+    "word": "casa",
+    "category": "objetos"
+  },
+  {
+    "id": "w005",
+    "word": "manzana",
+    "category": "comida"
+  },
+  {
+    "id": "w006",
+    "word": "pelota",
+    "category": "deportes"
+  },
+  {
+    "id": "w007",
+    "word": "auto",
+    "category": "transporte"
+  },
+  {
+    "id": "w008",
+    "word": "flor",
+    "category": "naturaleza"
+  },
+  {
+    "id": "w010",
+    "word": "pez",
+    "category": "animales"
+  },
+  {
+    "id": "w011",
+    "word": "jirafa",
+    "category": "animales"
+  },
+  {
+    "id": "w012",
+    "word": "bicicleta",
+    "category": "transporte"
+  },
+  {
+    "id": "w013",
+    "word": "paraguas",
+    "category": "objetos"
+  },
+  {
+    "id": "w014",
+    "word": "hamburguesa",
+    "category": "comida"
+  },
+  {
+    "id": "w016",
+    "word": "guitarra",
+    "category": "objetos"
+  },
+  {
+    "id": "w017",
+    "word": "bombero",
+    "category": "profesiones"
+  },
+  {
+    "id": "w018",
+    "word": "patineta",
+    "category": "deportes"
+  },
+  {
+    "id": "w019",
+    "word": "canguro",
+    "category": "animales"
+  },
+  {
+    "id": "w020",
+    "word": "castillo",
+    "category": "lugares"
+  },
+  {
+    "id": "w022",
+    "word": "telescopio",
+    "category": "objetos"
+  },
+  {
+    "id": "w023",
+    "word": "rinoceronte",
+    "category": "animales"
+  },
+  {
+    "id": "w024",
+    "word": "submarino",
+    "category": "transporte"
+  },
+  {
+    "id": "w025",
+    "word": "escalera",
+    "category": "objetos"
+  },
+  {
+    "id": "w026",
+    "word": "astronauta",
+    "category": "profesiones"
+  },
+  {
+    "id": "w027",
+    "word": "laberinto",
+    "category": "lugares"
+  },
+  {
+    "id": "w028",
+    "word": "microscopio",
+    "category": "objetos"
+  },
+  {
+    "id": "w029",
+    "word": "cocodrilo",
+    "category": "animales"
+  },
+  {
+    "id": "import-fd70a93195d8",
+    "word": "abanico"
+  },
+  {
+    "id": "import-5aa1110542ba",
+    "word": "abeja"
+  },
+  {
+    "id": "import-20ece292e6ce",
+    "word": "abogado"
+  },
+  {
+    "id": "import-707a36f990aa",
+    "word": "abridor de botellas"
+  },
+  {
+    "id": "import-48686a5267e3",
+    "word": "abridor de latas"
+  },
+  {
+    "id": "import-03d09fa5c55c",
+    "word": "abrigo"
+  },
+  {
+    "id": "import-898cea3ec0cd",
+    "word": "abuela"
+  },
+  {
+    "id": "import-c8821ed38c01",
+    "word": "acantilado"
+  },
+  {
+    "id": "import-c09f7a54ec5e",
+    "word": "aceite"
+  },
+  {
+    "id": "import-f6762d9fbbad",
+    "word": "aceituna"
+  },
+  {
+    "id": "import-36e1527bea0d",
+    "word": "acelga"
+  },
+  {
+    "id": "import-0b9456c0aab2",
+    "word": "acordeón"
+  },
+  {
+    "id": "import-13aaadf6fdb0",
+    "word": "acróbata"
+  },
+  {
+    "id": "import-4ed3655ea94b",
+    "word": "actor"
+  },
+  {
+    "id": "import-2cf435eee91f",
+    "word": "acuario"
+  },
+  {
+    "id": "import-c05ac41a727a",
+    "word": "adaptador"
+  },
+  {
+    "id": "import-bec89fc5f75a",
+    "word": "aeropuerto"
+  },
+  {
+    "id": "import-b5c7d30eef54",
+    "word": "afilador de cuchillos"
+  },
+  {
+    "id": "import-f57bcd84f13a",
+    "word": "agricultor"
+  },
+  {
+    "id": "import-c1962c232baf",
+    "word": "agua"
+  },
+  {
+    "id": "import-e785dd677eb8",
+    "word": "aguja"
+  },
+  {
+    "id": "import-96ac31d6dbca",
+    "word": "agujero"
+  },
+  {
+    "id": "import-30a50ef6bd3a",
+    "word": "aire acondicionado"
+  },
+  {
+    "id": "import-718f2b017a91",
+    "word": "ajedrez"
+  },
+  {
+    "id": "import-63b963ade1bb",
+    "word": "ajo"
+  },
+  {
+    "id": "import-654fb6420491",
+    "word": "alambre de púas"
+  },
+  {
+    "id": "import-31a4cd41c8c7",
+    "word": "alarma"
+  },
+  {
+    "id": "import-c60f645a9ee1",
+    "word": "albahaca"
+  },
+  {
+    "id": "import-61f71306e90f",
+    "word": "albañil"
+  },
+  {
+    "id": "import-aa46e7bed7f6",
+    "word": "albóndiga"
+  },
+  {
+    "id": "import-751a73301958",
+    "word": "alcachofa"
+  },
+  {
+    "id": "import-df45d389de9f",
+    "word": "alcalde"
+  },
+  {
+    "id": "import-d415fde4c09d",
+    "word": "alcantarilla"
+  },
+  {
+    "id": "import-d005cab85add",
+    "word": "alce"
+  },
+  {
+    "id": "import-52efcb6c3e9a",
+    "word": "alcohol"
+  },
+  {
+    "id": "import-b44c29bca545",
+    "word": "aleta"
+  },
+  {
+    "id": "import-cffc17f26ae1",
+    "word": "alfajor"
+  },
+  {
+    "id": "import-5d9647153728",
+    "word": "alfiler"
+  },
+  {
+    "id": "import-22015a1bac34",
+    "word": "alfombra"
+  },
+  {
+    "id": "import-b07b21503457",
+    "word": "algodón"
+  },
+  {
+    "id": "import-83690e515f5e",
+    "word": "algodón dulce"
+  },
+  {
+    "id": "import-5afdd1418e87",
+    "word": "alianza"
+  },
+  {
+    "id": "import-70fca68b613c",
+    "word": "alicate"
+  },
+  {
+    "id": "import-6e17796decd0",
+    "word": "almacén"
+  },
+  {
+    "id": "import-06cf85e84b09",
+    "word": "almendra"
+  },
+  {
+    "id": "import-62e77dc195a7",
+    "word": "almohada"
+  },
+  {
+    "id": "import-6a9677e84f98",
+    "word": "almuerzo"
+  },
+  {
+    "id": "import-8e715bf00932",
+    "word": "alpaca"
+  },
+  {
+    "id": "import-6c942d4a9428",
+    "word": "alpinista"
+  },
+  {
+    "id": "import-925ae836f50d",
+    "word": "altavoz"
+  },
+  {
+    "id": "import-98d58c0a38d8",
+    "word": "ambulancia"
+  },
+  {
+    "id": "import-07496cb23f6e",
+    "word": "ametralladora"
+  },
+  {
+    "id": "import-01f07beb8567",
+    "word": "amigo"
+  },
+  {
+    "id": "import-88e2a948a013",
+    "word": "lamparita"
+  },
+  {
+    "id": "import-ebdd560f97fd",
+    "word": "anaconda"
+  },
+  {
+    "id": "import-89ece4e4a222",
+    "word": "ancla"
+  },
+  {
+    "id": "import-2ae252db456c",
+    "word": "andador"
+  },
+  {
+    "id": "import-9d7d069d57aa",
+    "word": "andamio"
+  },
+  {
+    "id": "import-dee0473f106f",
+    "word": "anillo"
+  },
+  {
+    "id": "import-7d9c5dcdf0ad",
+    "word": "antena"
+  },
+  {
+    "id": "import-e61eff38c96b",
+    "word": "antorcha"
+  },
+  {
+    "id": "import-6cd5da6ffdaa",
+    "word": "anzuelo"
+  },
+  {
+    "id": "import-5953b7c48eca",
+    "word": "aparador"
+  },
+  {
+    "id": "import-dfa7fb1cb703",
+    "word": "apio"
+  },
+  {
+    "id": "import-c427c28d78bb",
+    "word": "apisonadora"
+  },
+  {
+    "id": "import-928bf405af92",
+    "word": "aplaudir"
+  },
+  {
+    "id": "import-026b6a67b902",
+    "word": "araña"
+  },
+  {
+    "id": "import-3946971fa07c",
+    "word": "arbusto"
+  },
+  {
+    "id": "import-5ed99fd9bdf4",
+    "word": "arcilla"
+  },
+  {
+    "id": "import-7e4b9801ff81",
+    "word": "arco"
+  },
+  {
+    "id": "import-c04c85e6fed9",
+    "word": "arco iris"
+  },
+  {
+    "id": "import-7f8e2d94ec27",
+    "word": "arco y flecha"
+  },
+  {
+    "id": "import-2b59e2212966",
+    "word": "ardilla"
+  },
+  {
+    "id": "import-bbcfcdbce600",
+    "word": "arena"
+  },
+  {
+    "id": "import-d6b79c5af25c",
+    "word": "arete"
+  },
+  {
+    "id": "import-6106563c5260",
+    "word": "armadillo"
+  },
+  {
+    "id": "import-e9bd3a30a5f5",
+    "word": "armadura"
+  },
+  {
+    "id": "import-2b9379369a66",
+    "word": "armario"
+  },
+  {
+    "id": "import-c8398ae2e4ed",
+    "word": "aro"
+  },
+  {
+    "id": "import-f9e5ff2115d4",
+    "word": "arpón"
+  },
+  {
+    "id": "import-74bbb284cd22",
+    "word": "arquero"
+  },
+  {
+    "id": "import-a92914abb41f",
+    "word": "arqueólogo"
+  },
+  {
+    "id": "import-388db0479429",
+    "word": "arquitecto"
+  },
+  {
+    "id": "import-fa9db510a295",
+    "word": "arroz"
+  },
+  {
+    "id": "import-6285f13de1d5",
+    "word": "arruga"
+  },
+  {
+    "id": "import-236dc3be6dd6",
+    "word": "artesano"
+  },
+  {
+    "id": "import-1ed945e3906d",
+    "word": "arveja"
+  },
+  {
+    "id": "import-91994b7685be",
+    "word": "arándano"
+  },
+  {
+    "id": "import-ca22e6efc77b",
+    "word": "asador"
+  },
+  {
+    "id": "import-8b452fd0c317",
+    "word": "ascensor"
+  },
+  {
+    "id": "import-455ff60d842b",
+    "word": "asfalto"
+  },
+  {
+    "id": "import-c85815039d07",
+    "word": "asno"
+  },
+  {
+    "id": "import-48ef3c30f5ff",
+    "word": "aspiradora"
+  },
+  {
+    "id": "import-26af4abc4762",
+    "word": "asteroide"
+  },
+  {
+    "id": "import-6425c41abcb3",
+    "word": "ataúd"
+  },
+  {
+    "id": "import-752b40607ecf",
+    "word": "atleta"
+  },
+  {
+    "id": "import-1673a3e2b356",
+    "word": "atún"
+  },
+  {
+    "id": "import-1982f92e335e",
+    "word": "auditorio"
+  },
+  {
+    "id": "import-b1fb0f86c060",
+    "word": "aula"
+  },
+  {
+    "id": "import-cfbc0f311890",
+    "word": "auriculares"
+  },
+  {
+    "id": "import-862ef10fc230",
+    "word": "autitos chocadores"
+  },
+  {
+    "id": "import-75b2634ad91b",
+    "word": "autobús"
+  },
+  {
+    "id": "import-dc2d2fb100d1",
+    "word": "autógrafo"
+  },
+  {
+    "id": "import-4ea9153ad3e6",
+    "word": "avalancha"
+  },
+  {
+    "id": "import-635277e2df0d",
+    "word": "avena"
+  },
+  {
+    "id": "import-183e0904b819",
+    "word": "avestruz"
+  },
+  {
+    "id": "import-76aa71b5ad8b",
+    "word": "avispa"
+  },
+  {
+    "id": "import-1901d3a3ed84",
+    "word": "avión"
+  },
+  {
+    "id": "import-2cd5a2916ec9",
+    "word": "azada"
+  },
+  {
+    "id": "import-11b57fa1d8c2",
+    "word": "azafata"
+  },
+  {
+    "id": "import-6d249085dc0b",
+    "word": "azafrán"
+  },
+  {
+    "id": "import-c0e0175a17bd",
+    "word": "azalea"
+  },
+  {
+    "id": "import-1e893dda4170",
+    "word": "azucarero"
+  },
+  {
+    "id": "import-ae79e1c3f7f9",
+    "word": "azucena"
+  },
+  {
+    "id": "import-ebdcf56bfd8f",
+    "word": "azulejo"
+  },
+  {
+    "id": "import-59c21812e922",
+    "word": "azúcar"
+  },
+  {
+    "id": "import-8e74273bc63a",
+    "word": "babero"
+  },
+  {
+    "id": "import-17fe7da5c408",
+    "word": "babosa"
+  },
+  {
+    "id": "import-29b6681b4da2",
+    "word": "babuino"
+  },
+  {
+    "id": "import-b9512e58dcc6",
+    "word": "bacalao"
+  },
+  {
+    "id": "import-cebdd0c7f17f",
+    "word": "bailar"
+  },
+  {
+    "id": "import-b396444a5974",
+    "word": "bailarina"
+  },
+  {
+    "id": "import-2fc96aefc263",
+    "word": "balancín"
+  },
+  {
+    "id": "import-a3ce532109f4",
+    "word": "balanza"
+  },
+  {
+    "id": "import-4528aefc9d0b",
+    "word": "balcón"
+  },
+  {
+    "id": "import-50015d4fae10",
+    "word": "balde"
+  },
+  {
+    "id": "import-86e09de0618b",
+    "word": "ballena"
+  },
+  {
+    "id": "import-c82f3ac12b27",
+    "word": "ballet"
+  },
+  {
+    "id": "import-7e61aceae170",
+    "word": "básquet"
+  },
+  {
+    "id": "import-11f64b6f66a4",
+    "word": "balsa"
+  },
+  {
+    "id": "import-6ffc831edeb6",
+    "word": "bambú"
+  },
+  {
+    "id": "import-8339f984a030",
+    "word": "banco"
+  },
+  {
+    "id": "import-6678ff170a72",
+    "word": "bandera"
+  },
+  {
+    "id": "import-9ccab1a6d4d1",
+    "word": "banjo"
+  },
+  {
+    "id": "import-13485398b7da",
+    "word": "banquete"
+  },
+  {
+    "id": "import-e984191e2ee7",
+    "word": "barba"
+  },
+  {
+    "id": "import-97daa23dcc49",
+    "word": "barbacoa"
+  },
+  {
+    "id": "import-b7d6593a2bf6",
+    "word": "barbero"
+  },
+  {
+    "id": "import-45577c75196d",
+    "word": "barman"
+  },
+  {
+    "id": "import-2133d6589fb1",
+    "word": "barrendero"
+  },
+  {
+    "id": "import-3d154d6c311d",
+    "word": "barrera"
+  },
+  {
+    "id": "import-58923033b748",
+    "word": "barril"
+  },
+  {
+    "id": "import-255c56532f63",
+    "word": "bastón"
+  },
+  {
+    "id": "import-3d5e46e18d03",
+    "word": "basura"
+  },
+  {
+    "id": "import-09e7c8050aea",
+    "word": "basurero"
+  },
+  {
+    "id": "import-8467b174e821",
+    "word": "batata"
+  },
+  {
+    "id": "import-a9bccc7ac0ce",
+    "word": "bate"
+  },
+  {
+    "id": "import-2f758280dd9c",
+    "word": "batería"
+  },
+  {
+    "id": "import-dd64c438bf6b",
+    "word": "batido"
+  },
+  {
+    "id": "import-00656f4cb6d3",
+    "word": "batidora"
+  },
+  {
+    "id": "import-93e6c13c3867",
+    "word": "bañera"
+  },
+  {
+    "id": "import-1d7f53dfb132",
+    "word": "baño"
+  },
+  {
+    "id": "import-d6789df5aa40",
+    "word": "baúl"
+  },
+  {
+    "id": "import-5c7c319bec7e",
+    "word": "beber"
+  },
+  {
+    "id": "import-5bb308acf2f8",
+    "word": "bebé"
+  },
+  {
+    "id": "import-862e94e8150c",
+    "word": "benteveo"
+  },
+  {
+    "id": "import-d08fb1613b43",
+    "word": "berenjena"
+  },
+  {
+    "id": "import-efba4317739c",
+    "word": "bermudas"
+  },
+  {
+    "id": "import-8d51689c937a",
+    "word": "besar"
+  },
+  {
+    "id": "import-c1a0e168599a",
+    "word": "biberón"
+  },
+  {
+    "id": "import-973f3077d20b",
+    "word": "biblioteca"
+  },
+  {
+    "id": "import-8281aea4b80c",
+    "word": "bidé"
+  },
+  {
+    "id": "import-f299935744b3",
+    "word": "bife"
+  },
+  {
+    "id": "import-b6da75652b98",
+    "word": "bigote"
+  },
+  {
+    "id": "import-0a2f4a960a8b",
+    "word": "bikini"
+  },
+  {
+    "id": "import-4f28f7444e84",
+    "word": "billete"
+  },
+  {
+    "id": "import-ff16b999ddc8",
+    "word": "billetera"
+  },
+  {
+    "id": "import-a5a236ebe511",
+    "word": "birrete"
+  },
+  {
+    "id": "import-63778c4e8e9f",
+    "word": "bisonte"
+  },
+  {
+    "id": "import-17d8f112ce55",
+    "word": "blusa"
+  },
+  {
+    "id": "import-91bbfdeb0626",
+    "word": "boa"
+  },
+  {
+    "id": "import-42a50539b0df",
+    "word": "boca"
+  },
+  {
+    "id": "import-0a8c5e42b0b4",
+    "word": "bocina"
+  },
+  {
+    "id": "import-d6755114d20f",
+    "word": "boina"
+  },
+  {
+    "id": "import-2ddb786aae2a",
+    "word": "bola"
+  },
+  {
+    "id": "import-6f41b5d455c0",
+    "word": "bola de cristal"
+  },
+  {
+    "id": "import-0cf1fabe90a2",
+    "word": "bola de lana"
+  },
+  {
+    "id": "import-1beafc5a926d",
+    "word": "bolsillo"
+  },
+  {
+    "id": "import-315a22b81973",
+    "word": "bolígrafo"
+  },
+  {
+    "id": "import-bcb29f7eb5b9",
+    "word": "bomba"
+  },
+  {
+    "id": "import-6d2de84dca91",
+    "word": "bombilla"
+  },
+  {
+    "id": "import-a21c9182419d",
+    "word": "bombo"
+  },
+  {
+    "id": "import-58dd6ecbe470",
+    "word": "garrafa"
+  },
+  {
+    "id": "import-b4dfd74bccc0",
+    "word": "bombón"
+  },
+  {
+    "id": "import-9562384bbab4",
+    "word": "bonsai"
+  },
+  {
+    "id": "import-db1c877cb329",
+    "word": "bordar"
+  },
+  {
+    "id": "import-17f7fb03521a",
+    "word": "borrador"
+  },
+  {
+    "id": "import-641ea71f19cc",
+    "word": "bosque"
+  },
+  {
+    "id": "import-b80a2709da3d",
+    "word": "bota"
+  },
+  {
+    "id": "import-2bf3ae9bcfcf",
+    "word": "bote"
+  },
+  {
+    "id": "import-a7eab76841fb",
+    "word": "botella"
+  },
+  {
+    "id": "import-8ab680728743",
+    "word": "botón"
+  },
+  {
+    "id": "import-c3999cf1e921",
+    "word": "bowling"
+  },
+  {
+    "id": "import-15c90a7495a1",
+    "word": "boxeador"
+  },
+  {
+    "id": "import-eb98815a1fd1",
+    "word": "boxeo"
+  },
+  {
+    "id": "import-fd1e722b5452",
+    "word": "brazalete"
+  },
+  {
+    "id": "import-d2f68f12f4b6",
+    "word": "brazo"
+  },
+  {
+    "id": "import-069c48f94d20",
+    "word": "bruja"
+  },
+  {
+    "id": "import-c57c10ece2fd",
+    "word": "brócoli"
+  },
+  {
+    "id": "import-8b57d7e445c8",
+    "word": "bucear"
+  },
+  {
+    "id": "import-8c1a851eaa0c",
+    "word": "bufanda"
+  },
+  {
+    "id": "import-abfdf6cd1c3f",
+    "word": "buitre"
+  },
+  {
+    "id": "import-1bbef835bfa6",
+    "word": "bumerán"
+  },
+  {
+    "id": "import-82a4a1610dd4",
+    "word": "barco"
+  },
+  {
+    "id": "import-6f4acfcb05da",
+    "word": "burbuja"
+  },
+  {
+    "id": "import-c6ba45f1b6cc",
+    "word": "burro"
+  },
+  {
+    "id": "import-a63907aa518f",
+    "word": "béisbol"
+  },
+  {
+    "id": "import-043b61b776fd",
+    "word": "búfalo"
+  },
+  {
+    "id": "import-4631c2c2615d",
+    "word": "búho"
+  },
+  {
+    "id": "import-9379386efbef",
+    "word": "cabalgar"
+  },
+  {
+    "id": "import-dddcf0281323",
+    "word": "caballito de mar"
+  },
+  {
+    "id": "import-62b912d04256",
+    "word": "caballo"
+  },
+  {
+    "id": "import-718f92c5cc3c",
+    "word": "caballo de palo"
+  },
+  {
+    "id": "import-add7c43b82a7",
+    "word": "cabaña"
+  },
+  {
+    "id": "import-8ad73ce886cf",
+    "word": "cabello"
+  },
+  {
+    "id": "import-ba03ef3ed310",
+    "word": "cabeza"
+  },
+  {
+    "id": "import-e97ba6aed556",
+    "word": "cable"
+  },
+  {
+    "id": "import-8d4e7336dad3",
+    "word": "cabra"
+  },
+  {
+    "id": "import-676d1d6dc810",
+    "word": "cacao"
+  },
+  {
+    "id": "import-c113a457f301",
+    "word": "cacatúa"
+  },
+  {
+    "id": "import-e6c29ef86a89",
+    "word": "cacerola"
+  },
+  {
+    "id": "import-4d0aba148f11",
+    "word": "cactus"
+  },
+  {
+    "id": "import-21de1dbc16b7",
+    "word": "cadena"
+  },
+  {
+    "id": "import-0776a22976c4",
+    "word": "cafetera"
+  },
+  {
+    "id": "import-8246f4a00ef9",
+    "word": "cafetería"
+  },
+  {
+    "id": "import-f424452a9673",
+    "word": "café"
+  },
+  {
+    "id": "import-862448c9b226",
+    "word": "caja"
+  },
+  {
+    "id": "import-73d1aa655423",
+    "word": "caja de herramientas"
+  },
+  {
+    "id": "import-0927aa2844e8",
+    "word": "caja registradora"
+  },
+  {
+    "id": "import-cc4c401438ad",
+    "word": "cajón"
+  },
+  {
+    "id": "import-f443361eeada",
+    "word": "calabaza"
+  },
+  {
+    "id": "import-8eeefc822cf3",
+    "word": "calamar"
+  },
+  {
+    "id": "import-8f9f97eb45ed",
+    "word": "calle"
+  },
+  {
+    "id": "import-8a50e12822d7",
+    "word": "calvo"
+  },
+  {
+    "id": "import-4a93b2834d17",
+    "word": "calzoncillo"
+  },
+  {
+    "id": "import-1bef95abfc0f",
+    "word": "cama"
+  },
+  {
+    "id": "import-63d3648fe7a2",
+    "word": "camaleón"
+  },
+  {
+    "id": "import-95a64c92438a",
+    "word": "camello"
+  },
+  {
+    "id": "import-851c2e6d3057",
+    "word": "caminar"
+  },
+  {
+    "id": "import-4c2b2db03dcd",
+    "word": "camino"
+  },
+  {
+    "id": "import-586adcf16d0f",
+    "word": "camioneta"
+  },
+  {
+    "id": "import-90db2a49ff93",
+    "word": "camisa"
+  },
+  {
+    "id": "import-1fd198fead24",
+    "word": "camisón"
+  },
+  {
+    "id": "import-303ef7817e12",
+    "word": "camión"
+  },
+  {
+    "id": "import-665d08a23972",
+    "word": "camión de bomberos"
+  },
+  {
+    "id": "import-1dd36185324f",
+    "word": "campamento"
+  },
+  {
+    "id": "import-669b6726d89b",
+    "word": "campana"
+  },
+  {
+    "id": "import-69784d013e37",
+    "word": "canario"
+  },
+  {
+    "id": "import-c6443ac41e8c",
+    "word": "cancha"
+  },
+  {
+    "id": "import-ffdc680a0fd0",
+    "word": "candado"
+  },
+  {
+    "id": "import-415fe6be8b99",
+    "word": "canela"
+  },
+  {
+    "id": "import-df4753fce602",
+    "word": "cangrejo"
+  },
+  {
+    "id": "import-9917504cff1b",
+    "word": "bolita"
+  },
+  {
+    "id": "import-1c8b97dd56b2",
+    "word": "canilla"
+  },
+  {
+    "id": "import-65e534f22bd7",
+    "word": "canoa"
+  },
+  {
+    "id": "import-ad900d7b11e9",
+    "word": "cantar"
+  },
+  {
+    "id": "import-9c4fe980d46f",
+    "word": "cantimplora"
+  },
+  {
+    "id": "import-663869269c74",
+    "word": "capa"
+  },
+  {
+    "id": "import-ec8144c2d514",
+    "word": "capucha"
+  },
+  {
+    "id": "import-db4bcb59d5a6",
+    "word": "caracol"
+  },
+  {
+    "id": "import-2e3c65a31ece",
+    "word": "caramelo"
+  },
+  {
+    "id": "import-2b0b5e5f789b",
+    "word": "carnaval"
+  },
+  {
+    "id": "import-8ecc854e0639",
+    "word": "carne"
+  },
+  {
+    "id": "import-45ba007619ea",
+    "word": "carpeta"
+  },
+  {
+    "id": "import-e7056cea8803",
+    "word": "carpincho"
+  },
+  {
+    "id": "import-37913442d22f",
+    "word": "carpintero"
+  },
+  {
+    "id": "import-7338c5297271",
+    "word": "carrito"
+  },
+  {
+    "id": "import-85f6e40210b5",
+    "word": "carrusel"
+  },
+  {
+    "id": "import-b0f8e771d839",
+    "word": "carta"
+  },
+  {
+    "id": "import-73200b508558",
+    "word": "cartel"
+  },
+  {
+    "id": "import-fc8b93c89c2f",
+    "word": "cartera"
+  },
+  {
+    "id": "import-41284f915fdc",
+    "word": "cartero"
+  },
+  {
+    "id": "import-ec3bf23af3af",
+    "word": "cartuchera"
+  },
+  {
+    "id": "import-0cd1e80077a1",
+    "word": "cascada"
+  },
+  {
+    "id": "import-d610525e9c37",
+    "word": "cascanueces"
+  },
+  {
+    "id": "import-7e9a55dee637",
+    "word": "casco"
+  },
+  {
+    "id": "import-f8cb5baf1975",
+    "word": "cassette"
+  },
+  {
+    "id": "import-9ae947350b83",
+    "word": "castor"
+  },
+  {
+    "id": "import-035534c3fac4",
+    "word": "binoculares"
+  },
+  {
+    "id": "import-d79ed0357221",
+    "word": "catapulta"
+  },
+  {
+    "id": "import-6c351bdc9fd9",
+    "word": "catedral"
+  },
+  {
+    "id": "import-a6c27ee286ca",
+    "word": "cavar"
+  },
+  {
+    "id": "import-c0570420e99c",
+    "word": "cueva"
+  },
+  {
+    "id": "import-a78b6ea3c3d1",
+    "word": "cazador"
+  },
+  {
+    "id": "import-4e6ce7f6e99f",
+    "word": "caña de pescar"
+  },
+  {
+    "id": "import-3acb4032d40c",
+    "word": "cañón"
+  },
+  {
+    "id": "import-034778198a04",
+    "word": "cd"
+  },
+  {
+    "id": "import-866d5ebc22e4",
+    "word": "cebolla"
+  },
+  {
+    "id": "import-a5af05e62fec",
+    "word": "cebra"
+  },
+  {
+    "id": "import-8295c4052d24",
+    "word": "ceja"
+  },
+  {
+    "id": "import-cc1815e3c621",
+    "word": "celeri"
+  },
+  {
+    "id": "import-42a8713467cc",
+    "word": "cementerio"
+  },
+  {
+    "id": "import-a16f3c8f13c5",
+    "word": "cepillo"
+  },
+  {
+    "id": "import-e2d8e67d1880",
+    "word": "cepillo de dientes"
+  },
+  {
+    "id": "import-c522d41a12d7",
+    "word": "cerdo"
+  },
+  {
+    "id": "import-1a44e94804d4",
+    "word": "cereal"
+  },
+  {
+    "id": "import-59bf039c49ee",
+    "word": "cerebro"
+  },
+  {
+    "id": "import-ff180518bb92",
+    "word": "cereza"
+  },
+  {
+    "id": "import-af77896decf6",
+    "word": "cerradura"
+  },
+  {
+    "id": "import-e996f592b0e4",
+    "word": "cerveza"
+  },
+  {
+    "id": "import-183221b97c8d",
+    "word": "cesta"
+  },
+  {
+    "id": "import-08232b04f40c",
+    "word": "chaleco"
+  },
+  {
+    "id": "import-9563d28a1bb7",
+    "word": "champiñón"
+  },
+  {
+    "id": "import-b817e909d433",
+    "word": "champú"
+  },
+  {
+    "id": "import-d5f2e5c77054",
+    "word": "chef"
+  },
+  {
+    "id": "import-3329dddc65bb",
+    "word": "chicle"
+  },
+  {
+    "id": "import-d1d2f47ec05b",
+    "word": "chimenea"
+  },
+  {
+    "id": "import-641212d6454e",
+    "word": "chimpancé"
+  },
+  {
+    "id": "import-891c5feef171",
+    "word": "chocolate"
+  },
+  {
+    "id": "import-8b4b08b84d6d",
+    "word": "chorizo"
+  },
+  {
+    "id": "import-cfc4ad05747f",
+    "word": "chupete"
+  },
+  {
+    "id": "import-da687fa2af0b",
+    "word": "churros"
+  },
+  {
+    "id": "import-a66e4087a52a",
+    "word": "ciclismo"
+  },
+  {
+    "id": "import-b54cfda89820",
+    "word": "cielo"
+  },
+  {
+    "id": "import-676c04defc9d",
+    "word": "ciervo"
+  },
+  {
+    "id": "import-ddb1baad8000",
+    "word": "cigarra"
+  },
+  {
+    "id": "import-cfb5157f1c11",
+    "word": "cigüeña"
+  },
+  {
+    "id": "import-2ffb113581e4",
+    "word": "cine"
+  },
+  {
+    "id": "import-4a37f57d84b1",
+    "word": "cinta adhesiva"
+  },
+  {
+    "id": "import-06c4ddd5b8b8",
+    "word": "cinturón"
+  },
+  {
+    "id": "import-d51e68f16a6d",
+    "word": "cinturón de seguridad"
+  },
+  {
+    "id": "import-15325c0ec3d1",
+    "word": "circo"
+  },
+  {
+    "id": "import-091274dffbb1",
+    "word": "ciruela"
+  },
+  {
+    "id": "import-bc46561ffa88",
+    "word": "cisne"
+  },
+  {
+    "id": "import-7227e7100703",
+    "word": "ciudad"
+  },
+  {
+    "id": "import-f819c7651bfb",
+    "word": "clavo"
+  },
+  {
+    "id": "import-e3a93fa81145",
+    "word": "clip"
+  },
+  {
+    "id": "import-6b493efb5f15",
+    "word": "coati"
+  },
+  {
+    "id": "import-95b53aed801d",
+    "word": "cobra"
+  },
+  {
+    "id": "import-6c6e13daadc0",
+    "word": "cocina"
+  },
+  {
+    "id": "import-d632138a8131",
+    "word": "cocinar"
+  },
+  {
+    "id": "import-8830c20d3015",
+    "word": "cocinero"
+  },
+  {
+    "id": "import-09f836894fc1",
+    "word": "coco"
+  },
+  {
+    "id": "import-249c841b32c3",
+    "word": "codo"
+  },
+  {
+    "id": "import-d731b41b2142",
+    "word": "cofre"
+  },
+  {
+    "id": "import-9ec6c0462986",
+    "word": "cohete"
+  },
+  {
+    "id": "import-7ff2f15b8239",
+    "word": "cola"
+  },
+  {
+    "id": "import-afaeb8cad87a",
+    "word": "colador"
+  },
+  {
+    "id": "import-533953774315",
+    "word": "colchón"
+  },
+  {
+    "id": "import-72ae350008bb",
+    "word": "colibrí"
+  },
+  {
+    "id": "import-5fb9896e6b4c",
+    "word": "coliflor"
+  },
+  {
+    "id": "import-c5ac4fe12e51",
+    "word": "collar"
+  },
+  {
+    "id": "import-5359132b87be",
+    "word": "colmena"
+  },
+  {
+    "id": "import-5fb14f826fec",
+    "word": "comer"
+  },
+  {
+    "id": "import-a29d3f63ba3b",
+    "word": "cometa"
+  },
+  {
+    "id": "import-c15af4f1fc78",
+    "word": "computadora"
+  },
+  {
+    "id": "import-30513b3821ef",
+    "word": "compás"
+  },
+  {
+    "id": "import-dc82ab679270",
+    "word": "conducir"
+  },
+  {
+    "id": "import-ce523a995133",
+    "word": "conejillo de indias"
+  },
+  {
+    "id": "import-51390396e3fe",
+    "word": "conejo"
+  },
+  {
+    "id": "import-68f20f3278d8",
+    "word": "conejo de pascua"
+  },
+  {
+    "id": "import-f9b327b6398a",
+    "word": "confeti"
+  },
+  {
+    "id": "import-4168c2214e73",
+    "word": "congelador"
+  },
+  {
+    "id": "import-ec469b5a8e32",
+    "word": "cono de helado"
+  },
+  {
+    "id": "import-f9e09dc76cc3",
+    "word": "control remoto"
+  },
+  {
+    "id": "import-77f1988715bc",
+    "word": "copa"
+  },
+  {
+    "id": "import-dcbe4dd31e29",
+    "word": "corazón"
+  },
+  {
+    "id": "import-fc922d213c7c",
+    "word": "corbata"
+  },
+  {
+    "id": "import-b93eaf0e2d1c",
+    "word": "corcho"
+  },
+  {
+    "id": "import-99c93466473d",
+    "word": "cordero"
+  },
+  {
+    "id": "import-a1cc8d7aa33b",
+    "word": "cordón"
+  },
+  {
+    "id": "import-a0819d56d106",
+    "word": "corona"
+  },
+  {
+    "id": "import-2d2b5154e872",
+    "word": "corpiño"
+  },
+  {
+    "id": "import-43e97870fe6f",
+    "word": "correr"
+  },
+  {
+    "id": "import-e87ba54ee934",
+    "word": "cortadora de pasto"
+  },
+  {
+    "id": "import-d9866204fca1",
+    "word": "cortar"
+  },
+  {
+    "id": "import-339678380db0",
+    "word": "cortina"
+  },
+  {
+    "id": "import-34fe1b2e768d",
+    "word": "cortaúñas"
+  },
+  {
+    "id": "import-a9091cfb5afb",
+    "word": "coser"
+  },
+  {
+    "id": "import-d5c57800b4d3",
+    "word": "costilla"
+  },
+  {
+    "id": "import-8943bb6fa4b4",
+    "word": "costurera"
+  },
+  {
+    "id": "import-c807e0407088",
+    "word": "crayón"
+  },
+  {
+    "id": "import-bb5dad64c93a",
+    "word": "cierre"
+  },
+  {
+    "id": "import-91ecadc7d61f",
+    "word": "crepe"
+  },
+  {
+    "id": "import-040bee673af4",
+    "word": "cruz"
+  },
+  {
+    "id": "import-2fd702a1604a",
+    "word": "cráneo"
+  },
+  {
+    "id": "import-e8088c9095a2",
+    "word": "cuaderno"
+  },
+  {
+    "id": "import-20e722628d29",
+    "word": "cuadro"
+  },
+  {
+    "id": "import-0eda2fd31722",
+    "word": "cubo"
+  },
+  {
+    "id": "import-835bb4840e80",
+    "word": "cubo de rubik"
+  },
+  {
+    "id": "import-c87107da3e49",
+    "word": "cucaracha"
+  },
+  {
+    "id": "import-7b30da9d00aa",
+    "word": "cuchara"
+  },
+  {
+    "id": "import-6d9ea113ee95",
+    "word": "cucharón"
+  },
+  {
+    "id": "import-7b029a9e738d",
+    "word": "cuchillo"
+  },
+  {
+    "id": "import-ca40b95258b2",
+    "word": "cuello"
+  },
+  {
+    "id": "import-20c9d9e00a7a",
+    "word": "tazón"
+  },
+  {
+    "id": "import-1ae813555b5a",
+    "word": "cuerda"
+  },
+  {
+    "id": "import-a0b1f5fd97af",
+    "word": "cuervo"
+  },
+  {
+    "id": "import-e5d411becf01",
+    "word": "cuna"
+  },
+  {
+    "id": "import-1e4ade52b3e9",
+    "word": "cupcake"
+  },
+  {
+    "id": "import-388520a4faf7",
+    "word": "loro"
+  },
+  {
+    "id": "import-fe109606bc29",
+    "word": "cámara fotográfica"
+  },
+  {
+    "id": "import-338cf917af2c",
+    "word": "césped"
+  },
+  {
+    "id": "import-686856ac403a",
+    "word": "cómoda"
+  },
+  {
+    "id": "import-c9cd845fad2f",
+    "word": "cóndor"
+  },
+  {
+    "id": "import-9faf291e06c9",
+    "word": "dado"
+  },
+  {
+    "id": "import-cca39afda638",
+    "word": "damas"
+  },
+  {
+    "id": "import-0a2f757190df",
+    "word": "damasco"
+  },
+  {
+    "id": "import-bc370f94f6cf",
+    "word": "dedal"
+  },
+  {
+    "id": "import-8b9b43e964ef",
+    "word": "dedo"
+  },
+  {
+    "id": "import-d7f3f15f58e3",
+    "word": "delantal"
+  },
+  {
+    "id": "import-e91fed0a2b5e",
+    "word": "delfín"
+  },
+  {
+    "id": "import-eb1de93e4f1e",
+    "word": "dentadura"
+  },
+  {
+    "id": "import-be6a629c244f",
+    "word": "dentista"
+  },
+  {
+    "id": "import-2491606aedae",
+    "word": "departamento"
+  },
+  {
+    "id": "import-9731c8530575",
+    "word": "deportista"
+  },
+  {
+    "id": "import-77f78c54337f",
+    "word": "desagüe"
+  },
+  {
+    "id": "import-6987adf004aa",
+    "word": "desayuno"
+  },
+  {
+    "id": "import-bf7c48c3473e",
+    "word": "desfile"
+  },
+  {
+    "id": "import-2f0ea218e63f",
+    "word": "desierto"
+  },
+  {
+    "id": "import-e485aa2a92ac",
+    "word": "desodorante"
+  },
+  {
+    "id": "import-7ceb8e4a0a7d",
+    "word": "despertador"
+  },
+  {
+    "id": "import-e0cd3a0eadef",
+    "word": "destornillador"
+  },
+  {
+    "id": "import-ef09700897d1",
+    "word": "detective"
+  },
+  {
+    "id": "import-12332fe64532",
+    "word": "detergente"
+  },
+  {
+    "id": "import-cba7a9326564",
+    "word": "diamante"
+  },
+  {
+    "id": "import-37b3214f997d",
+    "word": "diario"
+  },
+  {
+    "id": "import-9398c1c25a1a",
+    "word": "dibujo"
+  },
+  {
+    "id": "import-eab86755064b",
+    "word": "diente"
+  },
+  {
+    "id": "import-5381f94eb8d8",
+    "word": "dinamita"
+  },
+  {
+    "id": "import-19bfd1be079a",
+    "word": "dinero"
+  },
+  {
+    "id": "import-09e9fb824cad",
+    "word": "dinosaurio"
+  },
+  {
+    "id": "import-5593282cb830",
+    "word": "dirigible"
+  },
+  {
+    "id": "import-9a1c2a67fcd8",
+    "word": "disco"
+  },
+  {
+    "id": "import-768fbd17b827",
+    "word": "discoteca"
+  },
+  {
+    "id": "import-dc3fa4dfc73f",
+    "word": "disquete"
+  },
+  {
+    "id": "import-8ee818be6d29",
+    "word": "diván"
+  },
+  {
+    "id": "import-10099878e72c",
+    "word": "dj"
+  },
+  {
+    "id": "import-777ab9ee80c0",
+    "word": "domador"
+  },
+  {
+    "id": "import-f6d23b4fc6d9",
+    "word": "dominó"
+  },
+  {
+    "id": "import-fc5ed9f5c6ff",
+    "word": "dormir"
+  },
+  {
+    "id": "import-13d63d3907e0",
+    "word": "dragón"
+  },
+  {
+    "id": "import-976df5d64e0f",
+    "word": "ducha"
+  },
+  {
+    "id": "import-83db3a295a71",
+    "word": "dulce de leche"
+  },
+  {
+    "id": "import-11179953b6f2",
+    "word": "durazno"
+  },
+  {
+    "id": "import-a61906a14ae4",
+    "word": "dvd"
+  },
+  {
+    "id": "import-36dd4a21db74",
+    "word": "dátil"
+  },
+  {
+    "id": "import-0acc7fadbc8e",
+    "word": "eclipse"
+  },
+  {
+    "id": "import-affe4c6c9667",
+    "word": "edificio"
+  },
+  {
+    "id": "import-d4d21e1cfaf1",
+    "word": "edredón"
+  },
+  {
+    "id": "import-5480e9c0dfd3",
+    "word": "elefante"
+  },
+  {
+    "id": "import-66a0794d150b",
+    "word": "elfo"
+  },
+  {
+    "id": "import-9ad2eef8a1c0",
+    "word": "elástico"
+  },
+  {
+    "id": "import-ca433960fd1f",
+    "word": "embarazada"
+  },
+  {
+    "id": "import-1fb19269b786",
+    "word": "embudo"
+  },
+  {
+    "id": "import-961108713a19",
+    "word": "empanada"
+  },
+  {
+    "id": "import-432fe541e288",
+    "word": "emperador"
+  },
+  {
+    "id": "import-37061cc58e91",
+    "word": "emú"
+  },
+  {
+    "id": "import-a66e1be5bd32",
+    "word": "encendedor"
+  },
+  {
+    "id": "import-4c7d7ad46c0d",
+    "word": "enchufe"
+  },
+  {
+    "id": "import-799989da047c",
+    "word": "encía"
+  },
+  {
+    "id": "import-830d8cbbb2f2",
+    "word": "enfermera"
+  },
+  {
+    "id": "import-99dc79c1efef",
+    "word": "engranaje"
+  },
+  {
+    "id": "import-31bd7df1216a",
+    "word": "enjambre"
+  },
+  {
+    "id": "import-047762ccc017",
+    "word": "ensalada"
+  },
+  {
+    "id": "import-642d73db7151",
+    "word": "ensaladera"
+  },
+  {
+    "id": "import-5b462babd869",
+    "word": "entrenador"
+  },
+  {
+    "id": "import-27106fc5d718",
+    "word": "envase"
+  },
+  {
+    "id": "import-1149d0921293",
+    "word": "equipaje"
+  },
+  {
+    "id": "import-3d8bf48b1a07",
+    "word": "erizo"
+  },
+  {
+    "id": "import-e304b5662c53",
+    "word": "erupción"
+  },
+  {
+    "id": "import-749ec75f89a1",
+    "word": "escalera mecánica"
+  },
+  {
+    "id": "import-a663c0f24213",
+    "word": "escarabajo"
+  },
+  {
+    "id": "import-581827bdea58",
+    "word": "escoba"
+  },
+  {
+    "id": "import-b1ad20b92451",
+    "word": "escopeta"
+  },
+  {
+    "id": "import-46763cc67f65",
+    "word": "escorpión"
+  },
+  {
+    "id": "import-d235851b46a0",
+    "word": "escritor"
+  },
+  {
+    "id": "import-d1baf9eafb70",
+    "word": "escritorio"
+  },
+  {
+    "id": "import-d4315838a665",
+    "word": "escudo"
+  },
+  {
+    "id": "import-6cb8387f0faf",
+    "word": "escuela"
+  },
+  {
+    "id": "import-a38b82ed9b53",
+    "word": "escultura"
+  },
+  {
+    "id": "import-36f2f005bc93",
+    "word": "escurreplatos"
+  },
+  {
+    "id": "import-98cdc1939c6c",
+    "word": "escáner"
+  },
+  {
+    "id": "import-48ac049b3b2a",
+    "word": "esfinge"
+  },
+  {
+    "id": "import-1171df2725fc",
+    "word": "esgrima"
+  },
+  {
+    "id": "import-24883b433645",
+    "word": "esmalte"
+  },
+  {
+    "id": "import-20701bd4cd9a",
+    "word": "esmoquin"
+  },
+  {
+    "id": "import-c7ebed29be1a",
+    "word": "espada"
+  },
+  {
+    "id": "import-6fc3f38f8755",
+    "word": "espagueti"
+  },
+  {
+    "id": "import-4eb06ea5b5e6",
+    "word": "espalda"
+  },
+  {
+    "id": "import-0b2d106d9b1b",
+    "word": "espejo"
+  },
+  {
+    "id": "import-5943bd56a6ca",
+    "word": "espinaca"
+  },
+  {
+    "id": "import-5c3d9d14a0f8",
+    "word": "espiral"
+  },
+  {
+    "id": "import-bd41fb23e862",
+    "word": "esponja"
+  },
+  {
+    "id": "import-7128839c1b8b",
+    "word": "esposas"
+  },
+  {
+    "id": "import-85c7fe0db137",
+    "word": "espuma"
+  },
+  {
+    "id": "import-0253879ca425",
+    "word": "espárrago"
+  },
+  {
+    "id": "import-4071ad3ac530",
+    "word": "espátula"
+  },
+  {
+    "id": "import-5e10242e0e2e",
+    "word": "espía"
+  },
+  {
+    "id": "import-9545576878dc",
+    "word": "esqueleto"
+  },
+  {
+    "id": "import-bba218e3e51a",
+    "word": "cantante"
+  },
+  {
+    "id": "import-53270e20cb7c",
+    "word": "esquí"
+  },
+  {
+    "id": "import-45c7f31454e0",
+    "word": "estacionamiento"
+  },
+  {
+    "id": "import-1ccac4ca60c7",
+    "word": "estación"
+  },
+  {
+    "id": "import-98778b44cf8c",
+    "word": "estante"
+  },
+  {
+    "id": "import-44c039040341",
+    "word": "estatua"
+  },
+  {
+    "id": "import-270d59340f2f",
+    "word": "estetoscopio"
+  },
+  {
+    "id": "import-a456671e71fc",
+    "word": "estornudar"
+  },
+  {
+    "id": "import-e0cab4078367",
+    "word": "estrella"
+  },
+  {
+    "id": "import-d5d4bc1d777c",
+    "word": "estudiante"
+  },
+  {
+    "id": "import-929245749ce7",
+    "word": "estómago"
+  },
+  {
+    "id": "import-dac90b3e035e",
+    "word": "etiqueta"
+  },
+  {
+    "id": "import-21b1c4baae6d",
+    "word": "excavadora"
+  },
+  {
+    "id": "import-e611229c40f0",
+    "word": "explosión"
+  },
+  {
+    "id": "import-d49c370773e3",
+    "word": "extraterrestre"
+  },
+  {
+    "id": "import-3cd22d848370",
+    "word": "falda"
+  },
+  {
+    "id": "import-3b660a83d52c",
+    "word": "familia"
+  },
+  {
+    "id": "import-fa812ab329ac",
+    "word": "fantasia"
+  },
+  {
+    "id": "import-bc576ff787d4",
+    "word": "fantasma"
+  },
+  {
+    "id": "import-fb430e74e540",
+    "word": "farmacia"
+  },
+  {
+    "id": "import-ff89cb051aba",
+    "word": "faro"
+  },
+  {
+    "id": "import-8ed985515c5f",
+    "word": "farol"
+  },
+  {
+    "id": "import-b9081c99fc87",
+    "word": "feliz"
+  },
+  {
+    "id": "import-4d7d55a78a3e",
+    "word": "felpudo"
+  },
+  {
+    "id": "import-311931bb1896",
+    "word": "fiesta"
+  },
+  {
+    "id": "import-28dc26346021",
+    "word": "filete"
+  },
+  {
+    "id": "import-2ed57602de7b",
+    "word": "filtro"
+  },
+  {
+    "id": "import-80ed2e44225e",
+    "word": "flamenco"
+  },
+  {
+    "id": "import-b6b9d0f846a9",
+    "word": "flauta"
+  },
+  {
+    "id": "import-8947e499a40a",
+    "word": "flecha"
+  },
+  {
+    "id": "import-e7c930424faa",
+    "word": "florero"
+  },
+  {
+    "id": "import-c0c4561e9b07",
+    "word": "flotador"
+  },
+  {
+    "id": "import-76667d45f8a2",
+    "word": "foca"
+  },
+  {
+    "id": "import-967e330c7ec0",
+    "word": "fogata"
+  },
+  {
+    "id": "import-f6d1beca0d0e",
+    "word": "folleto"
+  },
+  {
+    "id": "import-0eb57679c414",
+    "word": "foto"
+  },
+  {
+    "id": "import-d290bc2ea26d",
+    "word": "fotógrafo"
+  },
+  {
+    "id": "import-a32b7dda8742",
+    "word": "fractura"
+  },
+  {
+    "id": "import-2fbdf7a1888f",
+    "word": "frambuesa"
+  },
+  {
+    "id": "import-a44f4f55e7bd",
+    "word": "fregadero"
+  },
+  {
+    "id": "import-e439700a579f",
+    "word": "frente"
+  },
+  {
+    "id": "import-e7c92dc91f63",
+    "word": "freír"
+  },
+  {
+    "id": "import-64bb52296548",
+    "word": "frutero"
+  },
+  {
+    "id": "import-4a664d4bcbc2",
+    "word": "frutería"
+  },
+  {
+    "id": "import-c3d94fc16bf8",
+    "word": "frutilla"
+  },
+  {
+    "id": "import-3672f947601a",
+    "word": "frío"
+  },
+  {
+    "id": "import-29a2923a326c",
+    "word": "fuego"
+  },
+  {
+    "id": "import-3abbe9c08e30",
+    "word": "fuegos artificiales"
+  },
+  {
+    "id": "import-baaa441e63e3",
+    "word": "fuente"
+  },
+  {
+    "id": "import-e5ad82923c01",
+    "word": "funda"
+  },
+  {
+    "id": "import-c6174a4928f4",
+    "word": "furgón"
+  },
+  {
+    "id": "import-031c56d09e5e",
+    "word": "fusil"
+  },
+  {
+    "id": "import-8eb5341279f5",
+    "word": "fábrica"
+  },
+  {
+    "id": "import-efdbbb93df3c",
+    "word": "fénix"
+  },
+  {
+    "id": "import-c943c04fe87d",
+    "word": "fútbol"
+  },
+  {
+    "id": "import-959d918a1c69",
+    "word": "gafas"
+  },
+  {
+    "id": "import-caaa09c0dc06",
+    "word": "gafas de sol"
+  },
+  {
+    "id": "import-c65de981edd9",
+    "word": "galaxia"
+  },
+  {
+    "id": "import-5aa605b128b1",
+    "word": "galleta"
+  },
+  {
+    "id": "import-ecdd4db465ff",
+    "word": "gallina"
+  },
+  {
+    "id": "import-986d4b527605",
+    "word": "gallo"
+  },
+  {
+    "id": "import-f0cefee1c02a",
+    "word": "gancho"
+  },
+  {
+    "id": "import-7f37a88292d7",
+    "word": "ganso"
+  },
+  {
+    "id": "import-06c6bb5ccc26",
+    "word": "garaje"
+  },
+  {
+    "id": "import-52f7b74f7e1c",
+    "word": "garbanzo"
+  },
+  {
+    "id": "import-0120d4c06e50",
+    "word": "garganta"
+  },
+  {
+    "id": "import-f462c0b407e1",
+    "word": "garra"
+  },
+  {
+    "id": "import-cc5e5eecaa6b",
+    "word": "gaseosa"
+  },
+  {
+    "id": "import-ed92d45d35f9",
+    "word": "gasolina"
+  },
+  {
+    "id": "import-6b8d64218625",
+    "word": "gaviota"
+  },
+  {
+    "id": "import-3043056e4311",
+    "word": "gelatina"
+  },
+  {
+    "id": "import-c47fa839efb9",
+    "word": "gemelos"
+  },
+  {
+    "id": "import-68163581bf2f",
+    "word": "genio"
+  },
+  {
+    "id": "import-1fe3afaf1589",
+    "word": "gimnasio"
+  },
+  {
+    "id": "import-106cb00736b6",
+    "word": "girasol"
+  },
+  {
+    "id": "import-ef0fe543857b",
+    "word": "gladiador"
+  },
+  {
+    "id": "import-31039edaddb3",
+    "word": "globo"
+  },
+  {
+    "id": "import-03094a964590",
+    "word": "globo aerostático"
+  },
+  {
+    "id": "import-9ae7cc08c9b8",
+    "word": "gnomo"
+  },
+  {
+    "id": "import-e53d92caa56e",
+    "word": "golf"
+  },
+  {
+    "id": "import-3a9ec6ed00fa",
+    "word": "golondrina"
+  },
+  {
+    "id": "import-c19065ff5a04",
+    "word": "goma"
+  },
+  {
+    "id": "import-6cfd812b5dad",
+    "word": "flan"
+  },
+  {
+    "id": "import-8386ee913889",
+    "word": "gorila"
+  },
+  {
+    "id": "import-f3d4f3105a4f",
+    "word": "gorra"
+  },
+  {
+    "id": "import-dda0aa486023",
+    "word": "gorro"
+  },
+  {
+    "id": "import-244eebcd964a",
+    "word": "gota"
+  },
+  {
+    "id": "import-34d734a4ee19",
+    "word": "gps"
+  },
+  {
+    "id": "import-1bf322725bea",
+    "word": "grafiti"
+  },
+  {
+    "id": "import-2381d9d7fbde",
+    "word": "granada"
+  },
+  {
+    "id": "import-0e19f8ad2fbe",
+    "word": "granero"
+  },
+  {
+    "id": "import-47a3d3f16c8c",
+    "word": "granizo"
+  },
+  {
+    "id": "import-de2228207af8",
+    "word": "grapadora"
+  },
+  {
+    "id": "import-425fe48cf37c",
+    "word": "grillo"
+  },
+  {
+    "id": "import-455d1ce26109",
+    "word": "grúa"
+  },
+  {
+    "id": "import-93dc898d08b2",
+    "word": "guacamayo"
+  },
+  {
+    "id": "import-1c772e7ff575",
+    "word": "guacamole"
+  },
+  {
+    "id": "import-aa21460d3e09",
+    "word": "guanaco"
+  },
+  {
+    "id": "import-3b13b66a9e3a",
+    "word": "guante"
+  },
+  {
+    "id": "import-aec2c4bd40b5",
+    "word": "guardapolvo"
+  },
+  {
+    "id": "import-9bf2bc835464",
+    "word": "guepardo"
+  },
+  {
+    "id": "import-cf613314b966",
+    "word": "guillotina"
+  },
+  {
+    "id": "import-0352428d4ecf",
+    "word": "guirnalda"
+  },
+  {
+    "id": "import-21aed23269bc",
+    "word": "góndola"
+  },
+  {
+    "id": "import-ea3a8c7240a4",
+    "word": "hacha"
+  },
+  {
+    "id": "import-0263f893b84f",
+    "word": "hada"
+  },
+  {
+    "id": "import-1b983b19e77d",
+    "word": "halcón"
+  },
+  {
+    "id": "import-1b4f2911c019",
+    "word": "hamaca"
+  },
+  {
+    "id": "import-157d5ce87e95",
+    "word": "harina"
+  },
+  {
+    "id": "import-1f10ba1bcb15",
+    "word": "hebilla"
+  },
+  {
+    "id": "import-f9ebcf13d3a9",
+    "word": "heladera"
+  },
+  {
+    "id": "import-f41b173db4b6",
+    "word": "heladería"
+  },
+  {
+    "id": "import-d35dbc106281",
+    "word": "helado"
+  },
+  {
+    "id": "import-3817334c62d7",
+    "word": "helecho"
+  },
+  {
+    "id": "import-18d65cdeb2ef",
+    "word": "helicóptero"
+  },
+  {
+    "id": "import-3bb240ea3a92",
+    "word": "hermana"
+  },
+  {
+    "id": "import-9587a8303a7d",
+    "word": "hermano"
+  },
+  {
+    "id": "import-2473e3dcc93c",
+    "word": "herradura"
+  },
+  {
+    "id": "import-b913c6b17ec9",
+    "word": "herramienta"
+  },
+  {
+    "id": "import-80c6cb597587",
+    "word": "hidrante"
+  },
+  {
+    "id": "import-43cb48d6cd26",
+    "word": "hielo"
+  },
+  {
+    "id": "import-43d8b0b0221f",
+    "word": "hiena"
+  },
+  {
+    "id": "import-d073257f1b84",
+    "word": "higo"
+  },
+  {
+    "id": "import-15df97469da8",
+    "word": "hija"
+  },
+  {
+    "id": "import-cf233a5cdeed",
+    "word": "hijo"
+  },
+  {
+    "id": "import-bc79a481fabb",
+    "word": "hilo"
+  },
+  {
+    "id": "import-b26bf4432d8e",
+    "word": "hipopótamo"
+  },
+  {
+    "id": "import-51f2e171e052",
+    "word": "hocico"
+  },
+  {
+    "id": "import-f2847b1bd962",
+    "word": "hockey"
+  },
+  {
+    "id": "import-d4235bc03bba",
+    "word": "hoja"
+  },
+  {
+    "id": "import-bbf84e175457",
+    "word": "hombre lobo"
+  },
+  {
+    "id": "import-03294c0baa9a",
+    "word": "hombro"
+  },
+  {
+    "id": "import-ef123e79d4c9",
+    "word": "hormiga"
+  },
+  {
+    "id": "import-ed071b59b0d0",
+    "word": "horno"
+  },
+  {
+    "id": "import-2b2d005e88ce",
+    "word": "hospital"
+  },
+  {
+    "id": "import-14e833557d06",
+    "word": "hotel"
+  },
+  {
+    "id": "import-888b4cb31e51",
+    "word": "huerta"
+  },
+  {
+    "id": "import-e7d715d84503",
+    "word": "hueso"
+  },
+  {
+    "id": "import-12c2d512a3ad",
+    "word": "huevo"
+  },
+  {
+    "id": "import-46e398a363f0",
+    "word": "huevo de pascua"
+  },
+  {
+    "id": "import-a2499f63a3fa",
+    "word": "hula hoop"
+  },
+  {
+    "id": "import-365429ef9c61",
+    "word": "humo"
+  },
+  {
+    "id": "import-c3402d39c4b4",
+    "word": "huracán"
+  },
+  {
+    "id": "import-f53c19c36971",
+    "word": "hámster"
+  },
+  {
+    "id": "import-34147d502546",
+    "word": "hélice"
+  },
+  {
+    "id": "import-57fcbe587520",
+    "word": "héroe"
+  },
+  {
+    "id": "import-e66603da3bc1",
+    "word": "hígado"
+  },
+  {
+    "id": "import-8ad922a4f55f",
+    "word": "iceberg"
+  },
+  {
+    "id": "import-f163153f77e4",
+    "word": "iglesia"
+  },
+  {
+    "id": "import-20768d767059",
+    "word": "iglú"
+  },
+  {
+    "id": "import-d9b6a7bb30d6",
+    "word": "iguana"
+  },
+  {
+    "id": "import-1583579c8c6a",
+    "word": "impresora"
+  },
+  {
+    "id": "import-ed4eb96e890f",
+    "word": "imán"
+  },
+  {
+    "id": "import-ecb6e4fad556",
+    "word": "incendio"
+  },
+  {
+    "id": "import-ba4ba282d132",
+    "word": "inodoro"
+  },
+  {
+    "id": "import-4d0fb475b242",
+    "word": "internet"
+  },
+  {
+    "id": "import-7a822fa35753",
+    "word": "interruptor"
+  },
+  {
+    "id": "import-ef7fc5588732",
+    "word": "inundación"
+  },
+  {
+    "id": "import-c7db6a2a9b71",
+    "word": "invernadero"
+  },
+  {
+    "id": "import-d355446b069e",
+    "word": "invierno"
+  },
+  {
+    "id": "import-2b2eabed8697",
+    "word": "invitación"
+  },
+  {
+    "id": "import-444f0e109736",
+    "word": "inyección"
+  },
+  {
+    "id": "import-ef64ecf77953",
+    "word": "isla"
+  },
+  {
+    "id": "import-5b9a8940e7ab",
+    "word": "jabalina"
+  },
+  {
+    "id": "import-193c775dc7c1",
+    "word": "jabalí"
+  },
+  {
+    "id": "import-abdb1bf579c3",
+    "word": "jabón"
+  },
+  {
+    "id": "import-f001f9657647",
+    "word": "jaguar"
+  },
+  {
+    "id": "import-8d298a01d5ca",
+    "word": "jamón"
+  },
+  {
+    "id": "import-152b0c982fa7",
+    "word": "jardín"
+  },
+  {
+    "id": "import-9a36cb0dc588",
+    "word": "jarra"
+  },
+  {
+    "id": "import-32da0ebc20c9",
+    "word": "jarrón"
+  },
+  {
+    "id": "import-b6b915f74eba",
+    "word": "jaula"
+  },
+  {
+    "id": "import-1cf1396a0c9b",
+    "word": "jeans"
+  },
+  {
+    "id": "import-7bbd23ebde9a",
+    "word": "jengibre"
+  },
+  {
+    "id": "import-23dc64326ed1",
+    "word": "jeringa"
+  },
+  {
+    "id": "import-2f659ba6749c",
+    "word": "jet"
+  },
+  {
+    "id": "import-68673a576e66",
+    "word": "joyero"
+  },
+  {
+    "id": "import-e3941bfe6edb",
+    "word": "juez"
+  },
+  {
+    "id": "import-dffa7ef61cd7",
+    "word": "jugo"
+  },
+  {
+    "id": "import-989483c02f78",
+    "word": "juguete"
+  },
+  {
+    "id": "import-8779b41d1f29",
+    "word": "kayak"
+  },
+  {
+    "id": "import-1826e2db064b",
+    "word": "kimono"
+  },
+  {
+    "id": "import-0c58da9d57a0",
+    "word": "kiwi"
+  },
+  {
+    "id": "import-7a7363eeef16",
+    "word": "koala"
+  },
+  {
+    "id": "import-9ee804073a04",
+    "word": "kétchup"
+  },
+  {
+    "id": "import-6c8f8e21cc00",
+    "word": "labios"
+  },
+  {
+    "id": "import-069cf24c53b3",
+    "word": "laboratorio"
+  },
+  {
+    "id": "import-72605821ad5f",
+    "word": "ladrillo"
+  },
+  {
+    "id": "import-45c4b5de4b25",
+    "word": "lagartija"
+  },
+  {
+    "id": "import-2ebac3ff6235",
+    "word": "lagarto"
+  },
+  {
+    "id": "import-4e68e95b58a8",
+    "word": "lago"
+  },
+  {
+    "id": "import-56b5e813f47f",
+    "word": "laguna"
+  },
+  {
+    "id": "import-46f66c71e110",
+    "word": "lancha"
+  },
+  {
+    "id": "import-b97d855b8dbf",
+    "word": "langosta"
+  },
+  {
+    "id": "import-dd2b06414219",
+    "word": "lanza"
+  },
+  {
+    "id": "import-e068381bbd9e",
+    "word": "laptop"
+  },
+  {
+    "id": "import-ab4f6c0e5652",
+    "word": "lasaña"
+  },
+  {
+    "id": "import-00366908b7d7",
+    "word": "lata"
+  },
+  {
+    "id": "import-b820351294b5",
+    "word": "laurel"
+  },
+  {
+    "id": "import-4d51521f1f79",
+    "word": "lavadora"
+  },
+  {
+    "id": "import-582646ce94ca",
+    "word": "lavaplatos"
+  },
+  {
+    "id": "import-b62aa111ad5d",
+    "word": "lavar"
+  },
+  {
+    "id": "import-b2d4f0103052",
+    "word": "lavatorio"
+  },
+  {
+    "id": "import-81f6e7f8b8b7",
+    "word": "lazo"
+  },
+  {
+    "id": "import-510264d598be",
+    "word": "laúd"
+  },
+  {
+    "id": "import-3c60405a251f",
+    "word": "leche"
+  },
+  {
+    "id": "import-9205bc420d9d",
+    "word": "lechera"
+  },
+  {
+    "id": "import-827c7065857c",
+    "word": "lechuga"
+  },
+  {
+    "id": "import-c99cfa55f222",
+    "word": "lechón"
+  },
+  {
+    "id": "import-40a26dbccc0e",
+    "word": "leer"
+  },
+  {
+    "id": "import-d1eb2e1346c1",
+    "word": "lengua"
+  },
+  {
+    "id": "import-11ff981d7450",
+    "word": "lente"
+  },
+  {
+    "id": "import-96b2df4f17f2",
+    "word": "lenteja"
+  },
+  {
+    "id": "import-18b0c36c6445",
+    "word": "leopardo"
+  },
+  {
+    "id": "import-addf2c6fecab",
+    "word": "leña"
+  },
+  {
+    "id": "import-c97ba40ed421",
+    "word": "leñador"
+  },
+  {
+    "id": "import-54f131dff45b",
+    "word": "león"
+  },
+  {
+    "id": "import-3091672767a7",
+    "word": "librería"
+  },
+  {
+    "id": "import-17fc85d617e4",
+    "word": "libreta"
+  },
+  {
+    "id": "import-7d664b804ebe",
+    "word": "libro"
+  },
+  {
+    "id": "import-81249586fcf1",
+    "word": "libélula"
+  },
+  {
+    "id": "import-0aa20aaf00a0",
+    "word": "licuado"
+  },
+  {
+    "id": "import-475826632f6a",
+    "word": "licuadora"
+  },
+  {
+    "id": "import-1598d729017a",
+    "word": "liebre"
+  },
+  {
+    "id": "import-0c1a4b1f8955",
+    "word": "lima"
+  },
+  {
+    "id": "import-156e1cb92d30",
+    "word": "limonada"
+  },
+  {
+    "id": "import-9f44ffe06a3d",
+    "word": "limpiador"
+  },
+  {
+    "id": "import-9ae25fca673c",
+    "word": "limpiar"
+  },
+  {
+    "id": "import-943bd4451188",
+    "word": "limusina"
+  },
+  {
+    "id": "import-9fc74bdff2bd",
+    "word": "limón"
+  },
+  {
+    "id": "import-48c94a4bd3b7",
+    "word": "lince"
+  },
+  {
+    "id": "import-4b748bfd1beb",
+    "word": "linterna"
+  },
+  {
+    "id": "import-b1c7fd1004f9",
+    "word": "lira"
+  },
+  {
+    "id": "import-f11b07ed5156",
+    "word": "litera"
+  },
+  {
+    "id": "import-ad4ba4cc53b9",
+    "word": "llama"
+  },
+  {
+    "id": "import-b48663d247ed",
+    "word": "llave"
+  },
+  {
+    "id": "import-85cab25c649b",
+    "word": "llavero"
+  },
+  {
+    "id": "import-dfb6723fc09d",
+    "word": "llorar"
+  },
+  {
+    "id": "import-71d360f8691c",
+    "word": "llovizna"
+  },
+  {
+    "id": "import-b16f5946e46d",
+    "word": "lluvia"
+  },
+  {
+    "id": "import-4a98e660352b",
+    "word": "lobo"
+  },
+  {
+    "id": "import-318b53099d7c",
+    "word": "lobo marino"
+  },
+  {
+    "id": "import-46c2c8464e12",
+    "word": "locomotora"
+  },
+  {
+    "id": "import-b9e6b907c9f6",
+    "word": "locutor"
+  },
+  {
+    "id": "import-5ebd88c53f74",
+    "word": "lodo"
+  },
+  {
+    "id": "import-6398c85659e0",
+    "word": "lombriz"
+  },
+  {
+    "id": "import-c56e8e71c7f3",
+    "word": "lomo"
+  },
+  {
+    "id": "import-f08a644d5a1c",
+    "word": "lona"
+  },
+  {
+    "id": "import-aaa95ba6f24b",
+    "word": "lonchera"
+  },
+  {
+    "id": "import-e4c87b9ca9e0",
+    "word": "luces navideñas"
+  },
+  {
+    "id": "import-d7c712d75dd2",
+    "word": "luciérnaga"
+  },
+  {
+    "id": "import-4b7fad4f3f94",
+    "word": "luna"
+  },
+  {
+    "id": "import-900bac9f13ce",
+    "word": "lupa"
+  },
+  {
+    "id": "import-b9083bdafb8c",
+    "word": "lágrima"
+  },
+  {
+    "id": "import-87801c5ce3a5",
+    "word": "lámpara"
+  },
+  {
+    "id": "import-5187e8dbb950",
+    "word": "lápiz"
+  },
+  {
+    "id": "import-1d00145de533",
+    "word": "lémur"
+  },
+  {
+    "id": "import-442f0db5b01f",
+    "word": "macarrón"
+  },
+  {
+    "id": "import-1ce3ff276fe1",
+    "word": "machete"
+  },
+  {
+    "id": "import-3edf150ba76a",
+    "word": "madera"
+  },
+  {
+    "id": "import-10c4070b4a87",
+    "word": "madre"
+  },
+  {
+    "id": "import-fd154138b2ed",
+    "word": "mago"
+  },
+  {
+    "id": "import-afa2148c2a89",
+    "word": "maleta"
+  },
+  {
+    "id": "import-7714d003e85c",
+    "word": "maletero"
+  },
+  {
+    "id": "import-073ffa91cfcd",
+    "word": "maletín"
+  },
+  {
+    "id": "import-4128cb850259",
+    "word": "mamut"
+  },
+  {
+    "id": "import-554e72a0509c",
+    "word": "mandadero"
+  },
+  {
+    "id": "import-f5309af4104c",
+    "word": "mandarina"
+  },
+  {
+    "id": "import-21bd5291a7bb",
+    "word": "mandioca"
+  },
+  {
+    "id": "import-934aae49f648",
+    "word": "mango"
+  },
+  {
+    "id": "import-c098a6092ad2",
+    "word": "manguera"
+  },
+  {
+    "id": "import-8c5c978eced7",
+    "word": "manija"
+  },
+  {
+    "id": "import-ae89bc0b0cdd",
+    "word": "maniquí"
+  },
+  {
+    "id": "import-abf1aa4a5e1a",
+    "word": "mano"
+  },
+  {
+    "id": "import-15ce05ecc41f",
+    "word": "manta"
+  },
+  {
+    "id": "import-155f4e44dde8",
+    "word": "manteca"
+  },
+  {
+    "id": "import-18cbff759446",
+    "word": "mantel"
+  },
+  {
+    "id": "import-52840ab1a603",
+    "word": "mantequilla de maní"
+  },
+  {
+    "id": "import-2b76463f696c",
+    "word": "maní"
+  },
+  {
+    "id": "import-4a472d01a3c9",
+    "word": "mapa"
+  },
+  {
+    "id": "import-55eed4037ebd",
+    "word": "mapache"
+  },
+  {
+    "id": "import-a4bf995bae69",
+    "word": "maquillaje"
+  },
+  {
+    "id": "import-f670ebcbe2fb",
+    "word": "maraca"
+  },
+  {
+    "id": "import-051bc2b8f663",
+    "word": "maracuyá"
+  },
+  {
+    "id": "import-b63bae2cd5ad",
+    "word": "marcador"
+  },
+  {
+    "id": "import-9a3c60abcb00",
+    "word": "margarina"
+  },
+  {
+    "id": "import-3b191d948c4e",
+    "word": "margarita"
+  },
+  {
+    "id": "import-fca9539d521e",
+    "word": "marioneta"
+  },
+  {
+    "id": "import-476999d007d8",
+    "word": "mariposa"
+  },
+  {
+    "id": "import-9437b86534ab",
+    "word": "mariquita"
+  },
+  {
+    "id": "import-b564889c376b",
+    "word": "marte"
+  },
+  {
+    "id": "import-2221cb2eaea3",
+    "word": "martillo"
+  },
+  {
+    "id": "import-875645e04827",
+    "word": "masaje"
+  },
+  {
+    "id": "import-ac64921b4243",
+    "word": "matafuego"
+  },
+  {
+    "id": "import-715ba717c5c1",
+    "word": "matamoscas"
+  },
+  {
+    "id": "import-e15c955f5f41",
+    "word": "mayonesa"
+  },
+  {
+    "id": "import-0e24aa1e260d",
+    "word": "mazo"
+  },
+  {
+    "id": "import-b0fdf052c46e",
+    "word": "maíz"
+  },
+  {
+    "id": "import-91dfebc98f5a",
+    "word": "mecedora"
+  },
+  {
+    "id": "import-feee5a8362df",
+    "word": "medalla"
+  },
+  {
+    "id": "import-084aa7bb4ba8",
+    "word": "medias"
+  },
+  {
+    "id": "import-7209e12ecf01",
+    "word": "medusa"
+  },
+  {
+    "id": "import-fe4af11d2572",
+    "word": "megáfono"
+  },
+  {
+    "id": "import-08627a3864d8",
+    "word": "melón"
+  },
+  {
+    "id": "import-6fec19d10f03",
+    "word": "mentón"
+  },
+  {
+    "id": "import-bc8135c0256f",
+    "word": "mercurio"
+  },
+  {
+    "id": "import-f5d197bdd0c1",
+    "word": "merengue"
+  },
+  {
+    "id": "import-6853bc36be01",
+    "word": "mermelada"
+  },
+  {
+    "id": "import-f04cc316d72b",
+    "word": "mesa"
+  },
+  {
+    "id": "import-5a280e11dcd2",
+    "word": "mesero"
+  },
+  {
+    "id": "import-3e6c43bc4503",
+    "word": "meteorito"
+  },
+  {
+    "id": "import-1388b778db94",
+    "word": "metro"
+  },
+  {
+    "id": "import-0e8a94fc0e46",
+    "word": "mezquita"
+  },
+  {
+    "id": "import-16cc04647027",
+    "word": "microondas"
+  },
+  {
+    "id": "import-b21a57deea27",
+    "word": "micrófono"
+  },
+  {
+    "id": "import-3cec18369597",
+    "word": "miel"
+  },
+  {
+    "id": "import-1c346125e372",
+    "word": "mimeógrafo"
+  },
+  {
+    "id": "import-784586cf7f1b",
+    "word": "minifalda"
+  },
+  {
+    "id": "import-e46ec428103f",
+    "word": "minotauro"
+  },
+  {
+    "id": "import-d3acea6a66cf",
+    "word": "mirador"
+  },
+  {
+    "id": "import-ebd5f9da3324",
+    "word": "misil"
+  },
+  {
+    "id": "import-a02f4c78a6c4",
+    "word": "mochila"
+  },
+  {
+    "id": "import-b4f117002ef6",
+    "word": "molino"
+  },
+  {
+    "id": "import-96789696fc8a",
+    "word": "estrella de mar"
+  },
+  {
+    "id": "import-52f5c3204a69",
+    "word": "momia"
+  },
+  {
+    "id": "import-f1f1147fca45",
+    "word": "moneda"
+  },
+  {
+    "id": "import-9796809f7dae",
+    "word": "monitor"
+  },
+  {
+    "id": "import-b232e634284d",
+    "word": "monja"
+  },
+  {
+    "id": "import-4670e5c2cf30",
+    "word": "monje"
+  },
+  {
+    "id": "import-68caafb2fa51",
+    "word": "mono"
+  },
+  {
+    "id": "import-95a1e743dfb8",
+    "word": "monstruo"
+  },
+  {
+    "id": "import-450d0d6fd306",
+    "word": "montacargas"
+  },
+  {
+    "id": "import-9a5807ec4d7a",
+    "word": "montaña"
+  },
+  {
+    "id": "import-42d44d951ad3",
+    "word": "mora"
+  },
+  {
+    "id": "import-149334e48c27",
+    "word": "mordedor"
+  },
+  {
+    "id": "import-270604313ed3",
+    "word": "morsa"
+  },
+  {
+    "id": "import-6ef2d99538ac",
+    "word": "mortadela"
+  },
+  {
+    "id": "import-5cf2b74e3384",
+    "word": "mosaico"
+  },
+  {
+    "id": "import-4ae4981c4643",
+    "word": "mosca"
+  },
+  {
+    "id": "import-a0d889b92d90",
+    "word": "mosquito"
+  },
+  {
+    "id": "import-1003c8d90555",
+    "word": "mostaza"
+  },
+  {
+    "id": "import-1f7f1c7a647c",
+    "word": "moto"
+  },
+  {
+    "id": "import-b7a598b8333b",
+    "word": "motociclismo"
+  },
+  {
+    "id": "import-3548f54df184",
+    "word": "motociclista"
+  },
+  {
+    "id": "import-32da253883f4",
+    "word": "motocross"
+  },
+  {
+    "id": "import-32405e889a51",
+    "word": "motor"
+  },
+  {
+    "id": "import-78307992254b",
+    "word": "mozzarella"
+  },
+  {
+    "id": "import-e808177b7c0c",
+    "word": "muelle"
+  },
+  {
+    "id": "import-6e0012c588f9",
+    "word": "muffin"
+  },
+  {
+    "id": "import-141a748f5c07",
+    "word": "mula"
+  },
+  {
+    "id": "import-e06ac922fa01",
+    "word": "muleta"
+  },
+  {
+    "id": "import-6b680b8d7854",
+    "word": "mural"
+  },
+  {
+    "id": "import-49eff953c59f",
+    "word": "muralla"
+  },
+  {
+    "id": "import-a1a48da54b98",
+    "word": "murciélago"
+  },
+  {
+    "id": "import-10f8e6ddbbb6",
+    "word": "muro"
+  },
+  {
+    "id": "import-27df7bb2c4fc",
+    "word": "musculosa"
+  },
+  {
+    "id": "import-f62af2d0bf91",
+    "word": "museo"
+  },
+  {
+    "id": "import-eb5dbf969649",
+    "word": "musgo"
+  },
+  {
+    "id": "import-f1fe6b0acbad",
+    "word": "muslo"
+  },
+  {
+    "id": "import-6e45d6b0204f",
+    "word": "muñeca"
+  },
+  {
+    "id": "import-3c80616f8423",
+    "word": "muñeco de nieve"
+  },
+  {
+    "id": "import-d955d11dd582",
+    "word": "muñequera"
+  },
+  {
+    "id": "import-3dfdce4b9e21",
+    "word": "máquina de afeitar"
+  },
+  {
+    "id": "import-6e5ccb88d66d",
+    "word": "máquina de coser"
+  },
+  {
+    "id": "import-31113d84927a",
+    "word": "máquina de escribir"
+  },
+  {
+    "id": "import-a1038cbbb158",
+    "word": "máscara"
+  },
+  {
+    "id": "import-b7b38377e11e",
+    "word": "mástil"
+  },
+  {
+    "id": "import-08bbc3650063",
+    "word": "médico"
+  },
+  {
+    "id": "import-d296b93cac04",
+    "word": "músculo"
+  },
+  {
+    "id": "import-bd5b420f9e12",
+    "word": "nachos"
+  },
+  {
+    "id": "import-b6e1a00ea46d",
+    "word": "nadar"
+  },
+  {
+    "id": "import-3cf349408216",
+    "word": "naranja"
+  },
+  {
+    "id": "import-06256410b8e0",
+    "word": "nariz"
+  },
+  {
+    "id": "import-73196b1d4fb7",
+    "word": "natación"
+  },
+  {
+    "id": "import-6479f43aa0ca",
+    "word": "navaja"
+  },
+  {
+    "id": "import-f7a089fc9e24",
+    "word": "navidad"
+  },
+  {
+    "id": "import-0390517d3dd5",
+    "word": "nectarina"
+  },
+  {
+    "id": "import-a7c9342f92fa",
+    "word": "neptuno"
+  },
+  {
+    "id": "import-4efa13926826",
+    "word": "neumático"
+  },
+  {
+    "id": "import-670c2b4e9145",
+    "word": "nido"
+  },
+  {
+    "id": "import-2f1283ec13ab",
+    "word": "nieta"
+  },
+  {
+    "id": "import-39368b209091",
+    "word": "nieto"
+  },
+  {
+    "id": "import-c8cc05a1e657",
+    "word": "nieve"
+  },
+  {
+    "id": "import-04a4fce796c2",
+    "word": "ninja"
+  },
+  {
+    "id": "import-7f13090b6886",
+    "word": "niñera"
+  },
+  {
+    "id": "import-fdadc53ed478",
+    "word": "noche"
+  },
+  {
+    "id": "import-f92fad4e8ee3",
+    "word": "novios"
+  },
+  {
+    "id": "import-fcf84a84d037",
+    "word": "nube"
+  },
+  {
+    "id": "import-85782c7f503c",
+    "word": "nueces"
+  },
+  {
+    "id": "import-58529ce6779a",
+    "word": "nuggets"
+  },
+  {
+    "id": "import-7671e111d93f",
+    "word": "nutria"
+  },
+  {
+    "id": "import-834d2bc8b3b6",
+    "word": "oasis"
+  },
+  {
+    "id": "import-fb28f0e09689",
+    "word": "obelisco"
+  },
+  {
+    "id": "import-7857de297b27",
+    "word": "oboe"
+  },
+  {
+    "id": "import-68a57881f327",
+    "word": "océano"
+  },
+  {
+    "id": "import-c65a795a65cb",
+    "word": "oficina"
+  },
+  {
+    "id": "import-604d260c7742",
+    "word": "ogro"
+  },
+  {
+    "id": "import-2db9e0c62452",
+    "word": "ojo"
+  },
+  {
+    "id": "import-793f970c52de",
+    "word": "ola"
+  },
+  {
+    "id": "import-6dce7df4eaeb",
+    "word": "olla"
+  },
+  {
+    "id": "import-440acd82a656",
+    "word": "ombligo"
+  },
+  {
+    "id": "import-aec3db582a2b",
+    "word": "omelet"
+  },
+  {
+    "id": "import-862c0b25325f",
+    "word": "orangután"
+  },
+  {
+    "id": "import-5301685caf9f",
+    "word": "orca"
+  },
+  {
+    "id": "import-887dcbd1423f",
+    "word": "oreja"
+  },
+  {
+    "id": "import-378857df0a70",
+    "word": "orejeras"
+  },
+  {
+    "id": "import-08710e7a4934",
+    "word": "origami"
+  },
+  {
+    "id": "import-561b4e941893",
+    "word": "ornitorrinco"
+  },
+  {
+    "id": "import-b198acf2721c",
+    "word": "oro"
+  },
+  {
+    "id": "import-460488ec35bf",
+    "word": "orquídea"
+  },
+  {
+    "id": "import-075f927e0e2f",
+    "word": "oruga"
+  },
+  {
+    "id": "import-67553f599f81",
+    "word": "orégano"
+  },
+  {
+    "id": "import-4dceb5c03676",
+    "word": "oso"
+  },
+  {
+    "id": "import-200cf69f36ea",
+    "word": "oso polar"
+  },
+  {
+    "id": "import-ffdd06728f33",
+    "word": "ostra"
+  },
+  {
+    "id": "import-6a60258795c4",
+    "word": "otoño"
+  },
+  {
+    "id": "import-d67232de7a22",
+    "word": "oveja"
+  },
+  {
+    "id": "import-12a328b44b5c",
+    "word": "ovni"
+  },
+  {
+    "id": "import-05d4ac9a1600",
+    "word": "padre"
+  },
+  {
+    "id": "import-91bf80e8e51c",
+    "word": "paisaje"
+  },
+  {
+    "id": "import-95213d57ff5c",
+    "word": "pala"
+  },
+  {
+    "id": "import-22f23e56c212",
+    "word": "palacio"
+  },
+  {
+    "id": "import-fc6bbdecf6c0",
+    "word": "palanca"
+  },
+  {
+    "id": "import-cda909efab62",
+    "word": "paleta"
+  },
+  {
+    "id": "import-6adc487ff362",
+    "word": "palmera"
+  },
+  {
+    "id": "import-6e399c7a03b3",
+    "word": "palo"
+  },
+  {
+    "id": "import-bb9a4ea59e05",
+    "word": "paloma"
+  },
+  {
+    "id": "import-2fe9d8b0b046",
+    "word": "palomitas"
+  },
+  {
+    "id": "import-51f428e9293e",
+    "word": "palta"
+  },
+  {
+    "id": "import-bd2bd8216b9c",
+    "word": "pan"
+  },
+  {
+    "id": "import-6d922b247c83",
+    "word": "medialuna"
+  },
+  {
+    "id": "import-81a0de1827da",
+    "word": "panadero"
+  },
+  {
+    "id": "import-90c4483bc779",
+    "word": "panadería"
+  },
+  {
+    "id": "import-8685096d5618",
+    "word": "panqueque"
+  },
+  {
+    "id": "import-9435ae34075f",
+    "word": "pantalla"
+  },
+  {
+    "id": "import-64351aa9877f",
+    "word": "pantalón"
+  },
+  {
+    "id": "import-cf1a3af2d855",
+    "word": "pantano"
+  },
+  {
+    "id": "import-032ae6fb38db",
+    "word": "pantera"
+  },
+  {
+    "id": "import-47c0bdbd3a39",
+    "word": "pantorrilla"
+  },
+  {
+    "id": "import-84a045fb5902",
+    "word": "pantufla"
+  },
+  {
+    "id": "import-f722f20fc568",
+    "word": "papa"
+  },
+  {
+    "id": "import-cafe543b11b2",
+    "word": "papas fritas"
+  },
+  {
+    "id": "import-cb030c5eec3f",
+    "word": "papel"
+  },
+  {
+    "id": "import-5c41afbde930",
+    "word": "papel higiénico"
+  },
+  {
+    "id": "import-44e20bd5ca1d",
+    "word": "papá noel"
+  },
+  {
+    "id": "import-77d26286474d",
+    "word": "paquete"
+  },
+  {
+    "id": "import-215d103cb6e1",
+    "word": "parabrisas"
+  },
+  {
+    "id": "import-5aed4ad064e0",
+    "word": "paracaidista"
+  },
+  {
+    "id": "import-d929e81ca058",
+    "word": "paracaídas"
+  },
+  {
+    "id": "import-5a0daf03b2bd",
+    "word": "parachoques"
+  },
+  {
+    "id": "import-ab32d5706535",
+    "word": "pararrayos"
+  },
+  {
+    "id": "import-e317ef3cc861",
+    "word": "parasol"
+  },
+  {
+    "id": "import-ce9bd87a42e9",
+    "word": "pared"
+  },
+  {
+    "id": "import-6aa440a46722",
+    "word": "parque"
+  },
+  {
+    "id": "import-319aab1c34db",
+    "word": "parrilla"
+  },
+  {
+    "id": "import-869d03ab776c",
+    "word": "parrillada"
+  },
+  {
+    "id": "import-ab09513340b3",
+    "word": "pasaporte"
+  },
+  {
+    "id": "import-d9e80bdcb7ee",
+    "word": "pasarela"
+  },
+  {
+    "id": "import-46139b0b16d7",
+    "word": "pasta"
+  },
+  {
+    "id": "import-64013849b293",
+    "word": "pasta dental"
+  },
+  {
+    "id": "import-f1e835a09c63",
+    "word": "pastor"
+  },
+  {
+    "id": "import-67c38611cafb",
+    "word": "pata"
+  },
+  {
+    "id": "import-d37913a4a69e",
+    "word": "patinaje sobre hielo"
+  },
+  {
+    "id": "import-e5e9111495de",
+    "word": "patines"
+  },
+  {
+    "id": "import-e19bdda4b96b",
+    "word": "patio"
+  },
+  {
+    "id": "import-269cb45d944e",
+    "word": "pato"
+  },
+  {
+    "id": "import-cf8a4c092f1d",
+    "word": "pavo"
+  },
+  {
+    "id": "import-214eb6d6a149",
+    "word": "payaso"
+  },
+  {
+    "id": "import-17c4017ad3a7",
+    "word": "pañal"
+  },
+  {
+    "id": "import-db39f3d4253f",
+    "word": "paño"
+  },
+  {
+    "id": "import-008254f20826",
+    "word": "pañuelo"
+  },
+  {
+    "id": "import-451332177462",
+    "word": "peaje"
+  },
+  {
+    "id": "import-800665ff3214",
+    "word": "peatón"
+  },
+  {
+    "id": "import-8d3eb82f81af",
+    "word": "pedal"
+  },
+  {
+    "id": "import-3e90438bf243",
+    "word": "pegamento"
+  },
+  {
+    "id": "import-d027ff5519f7",
+    "word": "pegaso"
+  },
+  {
+    "id": "import-0fc240c41814",
+    "word": "pegatina"
+  },
+  {
+    "id": "import-92cd79e10dcb",
+    "word": "peine"
+  },
+  {
+    "id": "import-58a250ea3638",
+    "word": "pelo"
+  },
+  {
+    "id": "import-17d55b7a8446",
+    "word": "peluca"
+  },
+  {
+    "id": "import-8b05a1dfb155",
+    "word": "peluche"
+  },
+  {
+    "id": "import-ae026b178a6e",
+    "word": "peluquero"
+  },
+  {
+    "id": "import-841dac2972de",
+    "word": "pelícano"
+  },
+  {
+    "id": "import-1ce5f5f06dca",
+    "word": "península"
+  },
+  {
+    "id": "import-21e902fa9b23",
+    "word": "pepinillos"
+  },
+  {
+    "id": "import-7631047c2fb8",
+    "word": "pepino"
+  },
+  {
+    "id": "import-c9c2708d92b2",
+    "word": "pera"
+  },
+  {
+    "id": "import-6e5d195b26e7",
+    "word": "percha"
+  },
+  {
+    "id": "import-c6029d6dd3fa",
+    "word": "perchero"
+  },
+  {
+    "id": "import-23951b93103b",
+    "word": "perejil"
+  },
+  {
+    "id": "import-db7f30a03958",
+    "word": "perezoso"
+  },
+  {
+    "id": "import-71ea58aa789b",
+    "word": "perfume"
+  },
+  {
+    "id": "import-c0014a6afc18",
+    "word": "perfumería"
+  },
+  {
+    "id": "import-db6edd47f79e",
+    "word": "pergamino"
+  },
+  {
+    "id": "import-33ee7796c927",
+    "word": "periodista"
+  },
+  {
+    "id": "import-04fd22fa2b5b",
+    "word": "periódico"
+  },
+  {
+    "id": "import-26f2c0b48c6b",
+    "word": "perla"
+  },
+  {
+    "id": "import-7302fa2a7fcc",
+    "word": "pernil"
+  },
+  {
+    "id": "import-ef15b5cd9a64",
+    "word": "perra"
+  },
+  {
+    "id": "import-e01cec2b7e57",
+    "word": "perrito caliente"
+  },
+  {
+    "id": "import-edacaf86b7d6",
+    "word": "persiana"
+  },
+  {
+    "id": "import-4582b67f1f84",
+    "word": "pesa"
+  },
+  {
+    "id": "import-902dcd374351",
+    "word": "pesadilla"
+  },
+  {
+    "id": "import-9b2fdac1fbbd",
+    "word": "pesca"
+  },
+  {
+    "id": "import-16853357a520",
+    "word": "pescadería"
+  },
+  {
+    "id": "import-5dd507ce1a17",
+    "word": "pescado frito"
+  },
+  {
+    "id": "import-e67cebf9b9b5",
+    "word": "pescador"
+  },
+  {
+    "id": "import-1b8c9d05a51e",
+    "word": "pestañas"
+  },
+  {
+    "id": "import-4b6740af2958",
+    "word": "petróleo"
+  },
+  {
+    "id": "import-6686f70d52c4",
+    "word": "pianista"
+  },
+  {
+    "id": "import-5c07d1e47b9d",
+    "word": "piano"
+  },
+  {
+    "id": "import-2cc13a9e718d",
+    "word": "pico"
+  },
+  {
+    "id": "import-cfb3e59a2a0a",
+    "word": "pie"
+  },
+  {
+    "id": "import-d9ff65bc92ea",
+    "word": "piedra"
+  },
+  {
+    "id": "import-a32b0438ae40",
+    "word": "piercing"
+  },
+  {
+    "id": "import-3b327361628e",
+    "word": "pierna"
+  },
+  {
+    "id": "import-dcba4edcb224",
+    "word": "pijama"
+  },
+  {
+    "id": "import-455c1186e35e",
+    "word": "piloto"
+  },
+  {
+    "id": "import-890710e27c90",
+    "word": "pimiento"
+  },
+  {
+    "id": "import-65ad35c191f9",
+    "word": "pincel"
+  },
+  {
+    "id": "import-bf0fe01dd3e8",
+    "word": "pincho"
+  },
+  {
+    "id": "import-cb4c4aea6501",
+    "word": "ping pong"
+  },
+  {
+    "id": "import-67262e67c9cf",
+    "word": "pingüino"
+  },
+  {
+    "id": "import-beb13b0de46f",
+    "word": "pino"
+  },
+  {
+    "id": "import-d5b05cd99dd6",
+    "word": "pintalabios"
+  },
+  {
+    "id": "import-6efb2f764e76",
+    "word": "pintar"
+  },
+  {
+    "id": "import-fe9cb8f1f381",
+    "word": "pintor"
+  },
+  {
+    "id": "import-18b5e3e49337",
+    "word": "pinza"
+  },
+  {
+    "id": "import-37284fad5204",
+    "word": "pirata"
+  },
+  {
+    "id": "import-922af0fd65ec",
+    "word": "piraña"
+  },
+  {
+    "id": "import-b9f310db36c9",
+    "word": "piruleta"
+  },
+  {
+    "id": "import-0b964cc86cfd",
+    "word": "pirámide"
+  },
+  {
+    "id": "import-d87a9b683e80",
+    "word": "piscina"
+  },
+  {
+    "id": "import-90d94ae30f3b",
+    "word": "piso"
+  },
+  {
+    "id": "import-9df43a039add",
+    "word": "pista"
+  },
+  {
+    "id": "import-f0deaf8b41ff",
+    "word": "pistola"
+  },
+  {
+    "id": "import-1afd3ac8ad00",
+    "word": "pistolera"
+  },
+  {
+    "id": "import-6ee2c98d0ca5",
+    "word": "ananá"
+  },
+  {
+    "id": "import-592fc075dd05",
+    "word": "pitón"
+  },
+  {
+    "id": "import-b6cc13ff14a5",
+    "word": "pizarra"
+  },
+  {
+    "id": "import-1f6ccd2be75f",
+    "word": "pizza"
+  },
+  {
+    "id": "import-4f61be36d56c",
+    "word": "pizzero"
+  },
+  {
+    "id": "import-4904a7343399",
+    "word": "pizzería"
+  },
+  {
+    "id": "import-48ad01da55fe",
+    "word": "piña"
+  },
+  {
+    "id": "import-ba8f60516ed1",
+    "word": "plancha"
+  },
+  {
+    "id": "import-b307f180698e",
+    "word": "planeador"
+  },
+  {
+    "id": "import-c6f5aa325095",
+    "word": "planeta"
+  },
+  {
+    "id": "import-7d1a6177ae3a",
+    "word": "planta"
+  },
+  {
+    "id": "import-321bee424892",
+    "word": "plata"
+  },
+  {
+    "id": "import-5a2b7467d4ee",
+    "word": "platillo"
+  },
+  {
+    "id": "import-d4a4de4fb966",
+    "word": "plato"
+  },
+  {
+    "id": "import-abd5cf4ffb5b",
+    "word": "playa"
+  },
+  {
+    "id": "import-2366c31fc3f3",
+    "word": "plaza"
+  },
+  {
+    "id": "import-34dd26e27323",
+    "word": "pluma"
+  },
+  {
+    "id": "import-11f56b41bc83",
+    "word": "plátano"
+  },
+  {
+    "id": "import-ed1e48202b61",
+    "word": "poción"
+  },
+  {
+    "id": "import-2f514cd53279",
+    "word": "podio"
+  },
+  {
+    "id": "import-c8a8563279ff",
+    "word": "policía"
+  },
+  {
+    "id": "import-6a78f18cd7e5",
+    "word": "pollito"
+  },
+  {
+    "id": "import-0db6b74aff69",
+    "word": "pollo"
+  },
+  {
+    "id": "import-58b453ad1f75",
+    "word": "polvo"
+  },
+  {
+    "id": "import-f7e13a2f2370",
+    "word": "portaaviones"
+  },
+  {
+    "id": "import-c42112b26409",
+    "word": "portarretrato"
+  },
+  {
+    "id": "import-14288b8fa57b",
+    "word": "portón"
+  },
+  {
+    "id": "import-4b11215745a1",
+    "word": "postre"
+  },
+  {
+    "id": "import-5b8c09646320",
+    "word": "pozo"
+  },
+  {
+    "id": "import-e7ea9d065c8b",
+    "word": "presentador"
+  },
+  {
+    "id": "import-5cfbb084b2b4",
+    "word": "presidente"
+  },
+  {
+    "id": "import-611faee26e6c",
+    "word": "primavera"
+  },
+  {
+    "id": "import-3718e00ac45c",
+    "word": "princesa"
+  },
+  {
+    "id": "import-aabb211b66e8",
+    "word": "profesor"
+  },
+  {
+    "id": "import-93ddbf5ee159",
+    "word": "provolone"
+  },
+  {
+    "id": "import-cabbdbed2c09",
+    "word": "proyector de luz"
+  },
+  {
+    "id": "import-b92eafe2ba7f",
+    "word": "príncipe"
+  },
+  {
+    "id": "import-77ed4a0382f1",
+    "word": "prótesis"
+  },
+  {
+    "id": "import-0b24bca33f1e",
+    "word": "pudín"
+  },
+  {
+    "id": "import-40e61a659e09",
+    "word": "pueblo"
+  },
+  {
+    "id": "import-190e6debd827",
+    "word": "puente"
+  },
+  {
+    "id": "import-c0217a603b54",
+    "word": "puercoespín"
+  },
+  {
+    "id": "import-16924b922bf3",
+    "word": "puerta"
+  },
+  {
+    "id": "import-f6a237ed615c",
+    "word": "pulga"
+  },
+  {
+    "id": "import-eca6d8721fbb",
+    "word": "pulmón"
+  },
+  {
+    "id": "import-1f3f390d900e",
+    "word": "pulpo"
+  },
+  {
+    "id": "import-7066fdec5482",
+    "word": "pulsera"
+  },
+  {
+    "id": "import-d58099906c30",
+    "word": "puma"
+  },
+  {
+    "id": "import-819d9a803a51",
+    "word": "pupila"
+  },
+  {
+    "id": "import-a47114831192",
+    "word": "puré"
+  },
+  {
+    "id": "import-402fdfd11f84",
+    "word": "puñal"
+  },
+  {
+    "id": "import-6068598e3937",
+    "word": "pájaro carpintero"
+  },
+  {
+    "id": "import-a26fc8128c26",
+    "word": "pétalo"
+  },
+  {
+    "id": "import-a4f63cc508bb",
+    "word": "quesera"
+  },
+  {
+    "id": "import-8e5fc65edb4d",
+    "word": "queso"
+  },
+  {
+    "id": "import-60439c2ea86b",
+    "word": "quiosco"
+  },
+  {
+    "id": "import-d432c3525b9d",
+    "word": "radio"
+  },
+  {
+    "id": "import-da4971aa021a",
+    "word": "rallador"
+  },
+  {
+    "id": "import-e75d16cf7574",
+    "word": "rama"
+  },
+  {
+    "id": "import-887d91018869",
+    "word": "rampa"
+  },
+  {
+    "id": "import-80c0ff172a69",
+    "word": "rana"
+  },
+  {
+    "id": "import-99b454768f96",
+    "word": "raqueta"
+  },
+  {
+    "id": "import-2ceaff299e19",
+    "word": "rascacielos"
+  },
+  {
+    "id": "import-7725df6736a2",
+    "word": "rastrillo"
+  },
+  {
+    "id": "import-2d83f9e54cc1",
+    "word": "ratón"
+  },
+  {
+    "id": "import-0cb54e6e99bf",
+    "word": "ravioles"
+  },
+  {
+    "id": "import-cf200fd3c6ab",
+    "word": "rayo"
+  },
+  {
+    "id": "import-fd002adac629",
+    "word": "raíz"
+  },
+  {
+    "id": "import-78988010b890",
+    "word": "red"
+  },
+  {
+    "id": "import-cfcc06c6b699",
+    "word": "regadera"
+  },
+  {
+    "id": "import-721e8c821c6d",
+    "word": "regalo"
+  },
+  {
+    "id": "import-00698e87f868",
+    "word": "regla"
+  },
+  {
+    "id": "import-262e5843c3cd",
+    "word": "reina"
+  },
+  {
+    "id": "import-2e490be4ffa4",
+    "word": "reloj"
+  },
+  {
+    "id": "import-94e45b71d3f6",
+    "word": "remedio"
+  },
+  {
+    "id": "import-f963600168fc",
+    "word": "remo"
+  },
+  {
+    "id": "import-c8a498510d15",
+    "word": "remolacha"
+  },
+  {
+    "id": "import-83330899f3ca",
+    "word": "renacuajo"
+  },
+  {
+    "id": "import-429fe7400ea4",
+    "word": "reno"
+  },
+  {
+    "id": "import-866cffbd5d3b",
+    "word": "repisa"
+  },
+  {
+    "id": "import-99946585cfe4",
+    "word": "repollo"
+  },
+  {
+    "id": "import-7ede30c9fc79",
+    "word": "resaltador"
+  },
+  {
+    "id": "import-9e8cb07069ec",
+    "word": "restaurante"
+  },
+  {
+    "id": "import-ec3461e277c2",
+    "word": "retrovisor"
+  },
+  {
+    "id": "import-a280e318c986",
+    "word": "revista"
+  },
+  {
+    "id": "import-6ee8d60953aa",
+    "word": "revólver"
+  },
+  {
+    "id": "import-9fc518ef1925",
+    "word": "rey"
+  },
+  {
+    "id": "import-f17685fff370",
+    "word": "ricota"
+  },
+  {
+    "id": "import-efade50ee398",
+    "word": "rifle"
+  },
+  {
+    "id": "import-5c7d283db584",
+    "word": "ring"
+  },
+  {
+    "id": "import-aa584cc24629",
+    "word": "riñón"
+  },
+  {
+    "id": "import-b232ae125d1a",
+    "word": "robot"
+  },
+  {
+    "id": "import-c5210edb66dd",
+    "word": "rodeo"
+  },
+  {
+    "id": "import-c79c3857e8aa",
+    "word": "rodilla"
+  },
+  {
+    "id": "import-96b0eaa2d74f",
+    "word": "romero"
+  },
+  {
+    "id": "import-88d8be1078bd",
+    "word": "rompecabezas"
+  },
+  {
+    "id": "import-b937b287f61b",
+    "word": "ron"
+  },
+  {
+    "id": "import-ffae2073c083",
+    "word": "ropero"
+  },
+  {
+    "id": "import-5efc86ca883e",
+    "word": "rosa"
+  },
+  {
+    "id": "import-591901e72453",
+    "word": "rosquilla"
+  },
+  {
+    "id": "import-edba2be1f284",
+    "word": "rotulador"
+  },
+  {
+    "id": "import-ed95325b5e14",
+    "word": "rábano"
+  },
+  {
+    "id": "import-348f83686bf5",
+    "word": "río"
+  },
+  {
+    "id": "import-743f78d0c0a4",
+    "word": "rúcula"
+  },
+  {
+    "id": "import-0757b4bd332a",
+    "word": "sable"
+  },
+  {
+    "id": "import-462be1b5cc8b",
+    "word": "sacacorchos"
+  },
+  {
+    "id": "import-c1ff7ac2e083",
+    "word": "sacapuntas"
+  },
+  {
+    "id": "import-520aff2a1d38",
+    "word": "saco"
+  },
+  {
+    "id": "import-caf8dae1703b",
+    "word": "sal"
+  },
+  {
+    "id": "import-9a2505d5dd7d",
+    "word": "sala"
+  },
+  {
+    "id": "import-724d6f910812",
+    "word": "salamandra"
+  },
+  {
+    "id": "import-7dfa5910647b",
+    "word": "salami"
+  },
+  {
+    "id": "import-a39d1c179f59",
+    "word": "salchicha"
+  },
+  {
+    "id": "import-c31b095bd868",
+    "word": "salchichón"
+  },
+  {
+    "id": "import-3187df04121d",
+    "word": "salero"
+  },
+  {
+    "id": "import-1307240f492a",
+    "word": "salmón"
+  },
+  {
+    "id": "import-2880c73550e9",
+    "word": "salsa"
+  },
+  {
+    "id": "import-ee3354ad3b10",
+    "word": "saltamontes"
+  },
+  {
+    "id": "import-3772957d0f02",
+    "word": "saltar"
+  },
+  {
+    "id": "import-238ada77b8c7",
+    "word": "samurái"
+  },
+  {
+    "id": "import-716b09a43d83",
+    "word": "sandalia"
+  },
+  {
+    "id": "import-45de5edc2576",
+    "word": "sandía"
+  },
+  {
+    "id": "import-37b63baaeed5",
+    "word": "sangre"
+  },
+  {
+    "id": "import-d8d62af0f862",
+    "word": "sapo"
+  },
+  {
+    "id": "import-440d1f6009a9",
+    "word": "sardina"
+  },
+  {
+    "id": "import-0772131b48fc",
+    "word": "sartén"
+  },
+  {
+    "id": "import-814c589bc677",
+    "word": "sastre"
+  },
+  {
+    "id": "import-78811915d0e2",
+    "word": "saturno"
+  },
+  {
+    "id": "import-a4b51aa4e2e4",
+    "word": "satélite"
+  },
+  {
+    "id": "import-2cc815a825f9",
+    "word": "sauna"
+  },
+  {
+    "id": "import-7ced24b3e1c2",
+    "word": "saxófono"
+  },
+  {
+    "id": "import-d3f5cdbe1412",
+    "word": "secador de pelo"
+  },
+  {
+    "id": "import-1a94719eeeb5",
+    "word": "secadora"
+  },
+  {
+    "id": "import-f841bd7f17ac",
+    "word": "sello"
+  },
+  {
+    "id": "import-540e358b3aa7",
+    "word": "selva"
+  },
+  {
+    "id": "import-fd6b66b5b0d3",
+    "word": "semáforo"
+  },
+  {
+    "id": "import-3d355f393cae",
+    "word": "serpiente"
+  },
+  {
+    "id": "import-c5f6d425bc34",
+    "word": "serrucho"
+  },
+  {
+    "id": "import-5f775e20b788",
+    "word": "servilleta"
+  },
+  {
+    "id": "import-003d6b2ebabf",
+    "word": "seta"
+  },
+  {
+    "id": "import-a0f4ea7d9149",
+    "word": "short"
+  },
+  {
+    "id": "import-41250c14db7a",
+    "word": "sierra"
+  },
+  {
+    "id": "import-5eb60c0710ec",
+    "word": "silbato"
+  },
+  {
+    "id": "import-86546b912bc5",
+    "word": "silla"
+  },
+  {
+    "id": "import-9efc3886fbdd",
+    "word": "silla de ruedas"
+  },
+  {
+    "id": "import-88299356156d",
+    "word": "sillón"
+  },
+  {
+    "id": "import-30933186d61f",
+    "word": "sirena"
+  },
+  {
+    "id": "import-639c48ee2216",
+    "word": "sobre"
+  },
+  {
+    "id": "import-b6190998afa4",
+    "word": "sofá"
+  },
+  {
+    "id": "import-18d44db7dbff",
+    "word": "soldado"
+  },
+  {
+    "id": "import-9e7abfb6c213",
+    "word": "sombrero"
+  },
+  {
+    "id": "import-bfce12d570c5",
+    "word": "sonajero"
+  },
+  {
+    "id": "import-63ad0494b38b",
+    "word": "sonreír"
+  },
+  {
+    "id": "import-7190f075730c",
+    "word": "sonrisa"
+  },
+  {
+    "id": "import-4662abffddbc",
+    "word": "sopa"
+  },
+  {
+    "id": "import-9d041af4b104",
+    "word": "soplar"
+  },
+  {
+    "id": "import-83bb7738616c",
+    "word": "soplete"
+  },
+  {
+    "id": "import-e16a2ef60800",
+    "word": "sostén"
+  },
+  {
+    "id": "import-902d344398b6",
+    "word": "soufflé"
+  },
+  {
+    "id": "import-69ed74779f60",
+    "word": "spa"
+  },
+  {
+    "id": "import-761b4fbbdf6b",
+    "word": "spray"
+  },
+  {
+    "id": "import-641859bf07bf",
+    "word": "suegra"
+  },
+  {
+    "id": "import-d893ebba14ee",
+    "word": "suero"
+  },
+  {
+    "id": "import-848c64ca86a9",
+    "word": "supermercado"
+  },
+  {
+    "id": "import-a001cca444c6",
+    "word": "surf"
+  },
+  {
+    "id": "import-79166998687a",
+    "word": "suricata"
+  },
+  {
+    "id": "import-451dcf9913bf",
+    "word": "sushi"
+  },
+  {
+    "id": "import-17c2272459e1",
+    "word": "suéter"
+  },
+  {
+    "id": "import-92a334cd0af1",
+    "word": "sábana"
+  },
+  {
+    "id": "import-ca96b69e5958",
+    "word": "sándwich"
+  },
+  {
+    "id": "import-926d772a683b",
+    "word": "sótano"
+  },
+  {
+    "id": "import-10ad4f42ddac",
+    "word": "tabla"
+  },
+  {
+    "id": "import-7b459f8dc479",
+    "word": "tablero"
+  },
+  {
+    "id": "import-d25265737f39",
+    "word": "tableta"
+  },
+  {
+    "id": "import-7e8b20e6755e",
+    "word": "taburete"
+  },
+  {
+    "id": "import-9dc4319c27f6",
+    "word": "taco"
+  },
+  {
+    "id": "import-76a2e2d0ee6b",
+    "word": "tacón alto"
+  },
+  {
+    "id": "import-777b54061fd0",
+    "word": "taladro"
+  },
+  {
+    "id": "import-b8fcb578eebf",
+    "word": "talco"
+  },
+  {
+    "id": "import-60aaafcf3616",
+    "word": "tallarín"
+  },
+  {
+    "id": "import-0d503315a86c",
+    "word": "tallo"
+  },
+  {
+    "id": "import-c48421c92e77",
+    "word": "talón"
+  },
+  {
+    "id": "import-aedc2c6ce005",
+    "word": "tamborín"
+  },
+  {
+    "id": "import-c9b73ec5a9c7",
+    "word": "tapa"
+  },
+  {
+    "id": "import-81bf54944e1e",
+    "word": "tarjeta de crédito"
+  },
+  {
+    "id": "import-b8e0553061f8",
+    "word": "tarro"
+  },
+  {
+    "id": "import-360b3bda6da9",
+    "word": "tarta"
+  },
+  {
+    "id": "import-5680fb789826",
+    "word": "tarántula"
+  },
+  {
+    "id": "import-3ec1892cedde",
+    "word": "tatuaje"
+  },
+  {
+    "id": "import-4d82205a2028",
+    "word": "taxi"
+  },
+  {
+    "id": "import-ef513cd412d9",
+    "word": "taxista"
+  },
+  {
+    "id": "import-db75a0ab0931",
+    "word": "taxímetro"
+  },
+  {
+    "id": "import-f2b09da9d27d",
+    "word": "taza"
+  },
+  {
+    "id": "import-930221c8e5c8",
+    "word": "teatro"
+  },
+  {
+    "id": "import-945ba9194dcc",
+    "word": "techo"
+  },
+  {
+    "id": "import-aa01b7ef7146",
+    "word": "teclado"
+  },
+  {
+    "id": "import-79767e259946",
+    "word": "teja"
+  },
+  {
+    "id": "import-0e4d41b1985b",
+    "word": "tejado"
+  },
+  {
+    "id": "import-b170045f2c15",
+    "word": "tejón"
+  },
+  {
+    "id": "import-5f70c1d88c41",
+    "word": "telar"
+  },
+  {
+    "id": "import-80ea87f0d74c",
+    "word": "telaraña"
+  },
+  {
+    "id": "import-b52d5e5d533f",
+    "word": "teleférico"
+  },
+  {
+    "id": "import-bf6e40670176",
+    "word": "televisión"
+  },
+  {
+    "id": "import-9303fb5d2905",
+    "word": "teléfono"
+  },
+  {
+    "id": "import-a466fa200dee",
+    "word": "templo"
+  },
+  {
+    "id": "import-2c940edae056",
+    "word": "tendedero"
+  },
+  {
+    "id": "import-3470724a64ad",
+    "word": "tenedor"
+  },
+  {
+    "id": "import-3ca43e4160fd",
+    "word": "tenis"
+  },
+  {
+    "id": "import-dc12deb7aa28",
+    "word": "tenista"
+  },
+  {
+    "id": "import-c1012b20c19c",
+    "word": "tentáculos"
+  },
+  {
+    "id": "import-ee93be7b3b08",
+    "word": "tequila"
+  },
+  {
+    "id": "import-29848ff82640",
+    "word": "termo"
+  },
+  {
+    "id": "import-fdc75ba3a394",
+    "word": "termómetro"
+  },
+  {
+    "id": "import-8a041712b7d2",
+    "word": "ternero"
+  },
+  {
+    "id": "import-7c79d7fa3c3f",
+    "word": "terraza"
+  },
+  {
+    "id": "import-a2c2ae8c7e92",
+    "word": "terremoto"
+  },
+  {
+    "id": "import-b484fa1a7e07",
+    "word": "tesoro"
+  },
+  {
+    "id": "import-5cd42ee7908e",
+    "word": "tetera"
+  },
+  {
+    "id": "import-c35bf6e2b2bc",
+    "word": "tiara"
+  },
+  {
+    "id": "import-0d174c2813db",
+    "word": "tiburón"
+  },
+  {
+    "id": "import-586376963777",
+    "word": "tienda"
+  },
+  {
+    "id": "import-ac7effcad322",
+    "word": "tienda de campaña"
+  },
+  {
+    "id": "import-c7039f8547a7",
+    "word": "tierra"
+  },
+  {
+    "id": "import-c557c8fce1c6",
+    "word": "tigre"
+  },
+  {
+    "id": "import-72a04dfdac96",
+    "word": "tijera"
+  },
+  {
+    "id": "import-1634e6d78e61",
+    "word": "timbre"
+  },
+  {
+    "id": "import-e5ba5173363b",
+    "word": "timón"
+  },
+  {
+    "id": "import-8e3547d8f58c",
+    "word": "tinta"
+  },
+  {
+    "id": "import-81bed44e3c8c",
+    "word": "tiramisú"
+  },
+  {
+    "id": "import-91d6d784701f",
+    "word": "tiza"
+  },
+  {
+    "id": "import-1d087007f07b",
+    "word": "toalla"
+  },
+  {
+    "id": "import-52b96724618e",
+    "word": "tobillo"
+  },
+  {
+    "id": "import-6c50661ed59e",
+    "word": "tobogán"
+  },
+  {
+    "id": "import-fd07348bfdea",
+    "word": "tocador"
+  },
+  {
+    "id": "import-e2fcc48b5ff6",
+    "word": "tocino"
+  },
+  {
+    "id": "import-c5f99449e382",
+    "word": "tofu"
+  },
+  {
+    "id": "import-000673e32c28",
+    "word": "toga"
+  },
+  {
+    "id": "import-46ae5c48f41d",
+    "word": "toldo"
+  },
+  {
+    "id": "import-13f20098aaeb",
+    "word": "tomate"
+  },
+  {
+    "id": "import-aa3c34ce8950",
+    "word": "tomillo"
+  },
+  {
+    "id": "import-5e1e5ee98571",
+    "word": "topo"
+  },
+  {
+    "id": "import-46c89ef7880b",
+    "word": "tormenta"
+  },
+  {
+    "id": "import-474446ad24ee",
+    "word": "tornado"
+  },
+  {
+    "id": "import-7323baf3b5a0",
+    "word": "tornillo"
+  },
+  {
+    "id": "import-5c97f998cf70",
+    "word": "toro"
+  },
+  {
+    "id": "import-98c8ec3d64d2",
+    "word": "torpedo"
+  },
+  {
+    "id": "import-a006e3e5ba20",
+    "word": "torre"
+  },
+  {
+    "id": "import-9d14874e4867",
+    "word": "tortilla"
+  },
+  {
+    "id": "import-a9ca5ac71051",
+    "word": "tortuga"
+  },
+  {
+    "id": "import-cbb175232b45",
+    "word": "tostada"
+  },
+  {
+    "id": "import-29b162ad26fe",
+    "word": "tostadora"
+  },
+  {
+    "id": "import-53d432122899",
+    "word": "tractor"
+  },
+  {
+    "id": "import-73b04d045ac6",
+    "word": "traje"
+  },
+  {
+    "id": "import-9df8b288de17",
+    "word": "traje de baño"
+  },
+  {
+    "id": "import-5d413caedbb7",
+    "word": "trampa"
+  },
+  {
+    "id": "import-a0d2d1c29167",
+    "word": "trampolín"
+  },
+  {
+    "id": "import-ad50d0baca99",
+    "word": "transatlántico"
+  },
+  {
+    "id": "import-9c4c1c76fa1b",
+    "word": "transbordador espacial"
+  },
+  {
+    "id": "import-56c627b9808d",
+    "word": "tranvía"
+  },
+  {
+    "id": "import-7eb1c39ff99d",
+    "word": "trapeador"
+  },
+  {
+    "id": "import-467d0455a878",
+    "word": "trapecio"
+  },
+  {
+    "id": "import-15047c92a2c3",
+    "word": "tren"
+  },
+  {
+    "id": "import-9046bbac44e0",
+    "word": "trenza"
+  },
+  {
+    "id": "import-a8345f08216c",
+    "word": "triciclo"
+  },
+  {
+    "id": "import-49685371ceee",
+    "word": "tridente"
+  },
+  {
+    "id": "import-191743ecc93e",
+    "word": "trigo"
+  },
+  {
+    "id": "import-cba0b46f9bfc",
+    "word": "trineo"
+  },
+  {
+    "id": "import-a894d7c5070b",
+    "word": "trituradora"
+  },
+  {
+    "id": "import-560148aebe04",
+    "word": "triángulo"
+  },
+  {
+    "id": "import-5792be2f3bfd",
+    "word": "trofeo"
+  },
+  {
+    "id": "import-6984bd9bb151",
+    "word": "trombón"
+  },
+  {
+    "id": "import-d4974b2c4ea8",
+    "word": "trompa"
+  },
+  {
+    "id": "import-69bf76a9e4ff",
+    "word": "trompeta"
+  },
+  {
+    "id": "import-121b42d85a5e",
+    "word": "trompo"
+  },
+  {
+    "id": "import-df68d751baeb",
+    "word": "tronco"
+  },
+  {
+    "id": "import-ba3ded2e2569",
+    "word": "trono"
+  },
+  {
+    "id": "import-234b1735ed18",
+    "word": "trucha"
+  },
+  {
+    "id": "import-9ea1cfedf8fb",
+    "word": "trufa"
+  },
+  {
+    "id": "import-9ddfda5134de",
+    "word": "trébol"
+  },
+  {
+    "id": "import-8ddbf476fe1a",
+    "word": "trípode"
+  },
+  {
+    "id": "import-8ffd9b354349",
+    "word": "tsunami"
+  },
+  {
+    "id": "import-336fac892624",
+    "word": "tuba"
+  },
+  {
+    "id": "import-7fe71e81f2d2",
+    "word": "tubo"
+  },
+  {
+    "id": "import-aac654d4decf",
+    "word": "tubo de ensayo"
+  },
+  {
+    "id": "import-8b9578a9dcb7",
+    "word": "tucán"
+  },
+  {
+    "id": "import-8f54598d0bd6",
+    "word": "tulipán"
+  },
+  {
+    "id": "import-1579ce58d254",
+    "word": "tumba"
+  },
+  {
+    "id": "import-53022c118ccb",
+    "word": "turbante"
+  },
+  {
+    "id": "import-987321af6efe",
+    "word": "turbina"
+  },
+  {
+    "id": "import-4ec76f2e1dee",
+    "word": "turista"
+  },
+  {
+    "id": "import-ea4810d8cc3a",
+    "word": "turrón"
+  },
+  {
+    "id": "import-77bb3d0baf63",
+    "word": "té"
+  },
+  {
+    "id": "import-1ba203a5b175",
+    "word": "túnel"
+  },
+  {
+    "id": "import-8537372c9ff9",
+    "word": "túnica"
+  },
+  {
+    "id": "import-f4cd59105097",
+    "word": "unicornio"
+  },
+  {
+    "id": "import-3a6b88aac6ce",
+    "word": "uniforme"
+  },
+  {
+    "id": "import-24fe072eee3c",
+    "word": "universo"
+  },
+  {
+    "id": "import-2d2c2a1400d9",
+    "word": "uva"
+  },
+  {
+    "id": "import-49520ffd6159",
+    "word": "uña"
+  },
+  {
+    "id": "import-c0b3f2cd99ec",
+    "word": "vaca"
+  },
+  {
+    "id": "import-1f96a0e607df",
+    "word": "vagón"
+  },
+  {
+    "id": "import-3a5ccc236929",
+    "word": "vainilla"
+  },
+  {
+    "id": "import-84633b26f1cc",
+    "word": "valija"
+  },
+  {
+    "id": "import-66d0bcb99499",
+    "word": "vampiro"
+  },
+  {
+    "id": "import-f9cd6b75c763",
+    "word": "vaquero"
+  },
+  {
+    "id": "import-9a6028b4f412",
+    "word": "vaso"
+  },
+  {
+    "id": "import-eb1c0d7aaf31",
+    "word": "vela"
+  },
+  {
+    "id": "import-0d0a6724f8a9",
+    "word": "velero"
+  },
+  {
+    "id": "import-d4970347d1fd",
+    "word": "veleta"
+  },
+  {
+    "id": "import-803ddf02118a",
+    "word": "velo"
+  },
+  {
+    "id": "import-a5beb114beb2",
+    "word": "vendaje"
+  },
+  {
+    "id": "import-6fb965c334a3",
+    "word": "veneno"
+  },
+  {
+    "id": "import-39252f2ffc68",
+    "word": "ventana"
+  },
+  {
+    "id": "import-b772708af518",
+    "word": "ventilador"
+  },
+  {
+    "id": "import-952fa74954b9",
+    "word": "verano"
+  },
+  {
+    "id": "import-fd8b2d1ce473",
+    "word": "vereda"
+  },
+  {
+    "id": "import-f50e2745e550",
+    "word": "vestido"
+  },
+  {
+    "id": "import-cd55a1d5e505",
+    "word": "veterinario"
+  },
+  {
+    "id": "import-27f0b2a750fc",
+    "word": "videojuego"
+  },
+  {
+    "id": "import-5e4624f7fe18",
+    "word": "vidrio"
+  },
+  {
+    "id": "import-03a2a4eac2e7",
+    "word": "viento"
+  },
+  {
+    "id": "import-941b75f7b240",
+    "word": "vikingo"
+  },
+  {
+    "id": "import-e67661e1353e",
+    "word": "villano"
+  },
+  {
+    "id": "import-659799a2114c",
+    "word": "vinagre"
+  },
+  {
+    "id": "import-f0e4876639b7",
+    "word": "vino"
+  },
+  {
+    "id": "import-2f9d8b5e2779",
+    "word": "viola"
+  },
+  {
+    "id": "import-3c82ac6a4208",
+    "word": "violonchelo"
+  },
+  {
+    "id": "import-591646a6a0f0",
+    "word": "violín"
+  },
+  {
+    "id": "import-0d2b17c47b75",
+    "word": "visera"
+  },
+  {
+    "id": "import-d9400c38d9cc",
+    "word": "vitral"
+  },
+  {
+    "id": "import-c99eb3910ba3",
+    "word": "vodka"
+  },
+  {
+    "id": "import-1f19c582aa0a",
+    "word": "volante"
+  },
+  {
+    "id": "import-9510a0c1fd1b",
+    "word": "volar"
+  },
+  {
+    "id": "import-288b10156a2a",
+    "word": "volcán"
+  },
+  {
+    "id": "import-3668a8e4ba7c",
+    "word": "vóleibol"
+  },
+  {
+    "id": "import-f88b2185e9f0",
+    "word": "waffles"
+  },
+  {
+    "id": "import-75f5540a4254",
+    "word": "webcam"
+  },
+  {
+    "id": "import-f67868c17172",
+    "word": "whisky"
+  },
+  {
+    "id": "import-cd1517d96e93",
+    "word": "xilófono"
+  },
+  {
+    "id": "import-3d7a8ac2f73d",
+    "word": "campera"
+  },
+  {
+    "id": "import-f5e47034a83e",
+    "word": "yate"
+  },
+  {
+    "id": "import-fd2308d4881e",
+    "word": "yegua"
+  },
+  {
+    "id": "import-01de5cfa0142",
+    "word": "yelmo"
+  },
+  {
+    "id": "import-b76baa4c821b",
+    "word": "yema"
+  },
+  {
+    "id": "import-4a5901e8c66e",
+    "word": "yeso"
+  },
+  {
+    "id": "import-6b3bebb6d418",
+    "word": "yoga"
+  },
+  {
+    "id": "import-5bfddc0e5839",
+    "word": "yogur"
+  },
+  {
+    "id": "import-81ad2b4bcd31",
+    "word": "yoyó"
+  },
+  {
+    "id": "import-b2e9b19ea8e1",
+    "word": "yunque"
+  },
+  {
+    "id": "import-5730b67a9d69",
+    "word": "zanahoria"
+  },
+  {
+    "id": "import-c1036aa3675d",
+    "word": "zapallo"
+  },
+  {
+    "id": "import-91f4a03218f8",
+    "word": "zapatero"
+  },
+  {
+    "id": "import-06e2104a341c",
+    "word": "zapatilla"
+  },
+  {
+    "id": "import-d508dffa961b",
+    "word": "zapato"
+  },
+  {
+    "id": "import-56aa7c10574f",
+    "word": "zarigüeya"
+  },
+  {
+    "id": "import-cbc46cfd9df1",
+    "word": "zombi"
+  },
+  {
+    "id": "import-fbd04fb838cf",
+    "word": "zoológico"
+  },
+  {
+    "id": "import-c7abcdc3c57e",
+    "word": "zorro"
+  },
+  {
+    "id": "import-ef2069d6008f",
+    "word": "zueco"
+  },
+  {
+    "id": "import-a759ea9d0151",
+    "word": "zángano"
+  },
+  {
+    "id": "import-640aa1841429",
+    "word": "águila"
+  },
+  {
+    "id": "import-64ce6b1417f3",
+    "word": "álbum"
+  },
+  {
+    "id": "import-856446163767",
+    "word": "ángel"
+  },
+  {
+    "id": "import-07cc4c392eff",
+    "word": "árbol"
+  },
+  {
+    "id": "import-4c876d28607c",
+    "word": "árbol de navidad"
+  },
+  {
+    "id": "import-58557f789841",
+    "word": "ñandú"
+  },
+  {
+    "id": "import-44f1d5ab3fd1",
+    "word": "ñoquis"
+  },
+  {
+    "id": "import-7b3fb2ba6325",
+    "word": "óleo"
+  },
+  {
+    "id": "import-9d92c8877ff3",
+    "word": "órgano"
+  }
+]

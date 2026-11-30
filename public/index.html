@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#111827">
+  <meta name="description" content="DibujAR: dibujá, adiviná y divertite con tus amigos.">
+  <title>DibujAR — Dibujá y adiviná</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <div class="background-glow glow-one"></div>
+  <div class="background-glow glow-two"></div>
+
+  <main class="app-shell">
+    <header class="topbar">
+      <a class="brand" href="/" aria-label="DibujAR inicio">
+        <span class="brand-icon">✏️</span>
+        <span>Dibuj<span>AR</span></span>
+      </a>
+      <div class="connection">
+        <span id="connection-dot" class="connection-dot"></span>
+        <span id="connection-label">Conectando...</span>
+      </div>
+    </header>
+
+    <section id="home-screen" class="screen">
+      <div class="hero">
+        <div class="hero-tag">🎨 JUEGO ONLINE</div>
+        <h1>Una idea,<br><span>mil dibujos.</span></h1>
+        <p class="hero-description">
+          Dibujá una palabra, hacé que tu amigo la adivine
+          y competí por la mayor puntuación.
+        </p>
+      </div>
+
+      <section class="panel entry-panel">
+        <label for="player-name">¿Cómo te llamás?</label>
+        <input id="player-name" type="text" maxlength="20"
+          placeholder="Tu nombre" autocomplete="nickname">
+
+        <button id="create-room" class="button button-primary" disabled>
+          <span>＋</span> Crear una sala
+        </button>
+
+        <div class="separator"><span>O UNITE A UNA PARTIDA</span></div>
+
+        <label for="room-code">Código de la sala</label>
+        <input id="room-code" class="code-input" type="text"
+          maxlength="6" placeholder="ABC123" autocomplete="off">
+
+        <button id="join-room" class="button button-secondary" disabled>
+          Entrar a la sala
+        </button>
+        <p id="home-error" class="error-message" role="alert"></p>
+      </section>
+
+      <div class="feature-row">
+        <div><span>⚡</span> Tiempo real</div>
+        <div><span>🔒</span> Salas privadas</div>
+        <div><span>🖌️</span> Dibujá y adiviná</div>
+      </div>
+    </section>
+
+    <section id="lobby-screen" class="screen hidden">
+      <div class="lobby-heading">
+        <div class="hero-tag">🏠 SALA DE ESPERA</div>
+        <h1>¡Ya casi<br><span>empezamos!</span></h1>
+        <p>Compartí el código con la persona que va a jugar con vos.</p>
+      </div>
+
+      <section class="panel room-panel">
+        <span class="small-label">CÓDIGO DE TU SALA</span>
+        <div class="room-code-line">
+          <strong id="display-room-code">------</strong>
+          <button id="copy-code" class="copy-button" title="Copiar código">Copiar</button>
+        </div>
+
+        <div class="room-meta">
+          <span>👥 Jugadores</span>
+          <strong id="player-count">1 / 2</strong>
+        </div>
+
+        <div id="player-list" class="player-list"></div>
+
+        <div id="creator-note" class="creator-note">
+          Sos el creador. Cuando estén todos, podés comenzar.
+        </div>
+
+        <button id="start-game" class="button button-primary" disabled>
+          Comenzar partida
+        </button>
+        <p id="lobby-status" class="status-message">Esperando al otro jugador...</p>
+        <p id="lobby-error" class="error-message" role="alert"></p>
+        <button id="leave-room" class="text-button">Salir de la sala</button>
+      </section>
+    </section>
+
+    <section id="game-screen" class="screen game-screen hidden">
+      <div class="game-heading">
+        <div class="hero-tag">🎮 PARTIDA EN CURSO</div>
+        <div class="game-heading-row">
+          <div>
+            <h2 id="round-label">Ronda 1</h2>
+            <p id="turn-status">Preparando turno...</p>
+          </div>
+          <div class="timer" id="game-timer">60</div>
+        </div>
+      </div>
+
+      <section class="panel word-panel">
+        <div id="word-chooser" class="hidden">
+          <h3>Elegí una palabra para dibujar</h3>
+          <p>Solo vos podés ver estas opciones.</p>
+          <div id="word-options" class="word-options"></div>
+        </div>
+        <div id="secret-word-panel" class="hidden">
+          <span class="small-label">TU PALABRA SECRETA</span>
+          <strong id="secret-word">—</strong>
+        </div>
+        <div id="guessing-hint">
+          <strong>🤔 ¡Adiviná el dibujo!</strong>
+          <span>Escribí tu respuesta en el chat.</span>
+        </div>
+      </section>
+
+      <section class="board-panel panel">
+        <div class="board-topline">
+          <strong>🖌️ Pizarra</strong>
+          <span id="board-role">Esperando...</span>
+        </div>
+
+        <div class="canvas-wrap">
+          <canvas id="drawing-canvas" aria-label="Pizarra de dibujo"></canvas>
+          <div id="board-placeholder" class="board-placeholder">
+            <span>🎨</span>
+            <strong>La pizarra está lista</strong>
+            <small>Esperando que el dibujante elija una palabra...</small>
+          </div>
+        </div>
+
+        <button id="tools-toggle" class="floating-toggle tools-toggle"
+          type="button" aria-expanded="false" aria-controls="drawing-toolbar">
+          🎨 Herramientas
+        </button>
+        <div id="drawing-toolbar" class="drawing-toolbar">
+          <div class="tool-palette" role="group" aria-label="Herramientas de dibujo">
+            <button class="tool-button active" data-tool="brush" type="button"
+              aria-label="Pincel" aria-pressed="true" title="Pincel">🖌️</button>
+            <button class="tool-button" data-tool="eraser" type="button"
+              aria-label="Borrador" aria-pressed="false" title="Borrador">🧽</button>
+            <button class="tool-button" data-tool="line" type="button"
+              aria-label="Línea" aria-pressed="false" title="Línea">／</button>
+            <button class="tool-button" data-tool="rectangle" type="button"
+              aria-label="Rectángulo" aria-pressed="false" title="Rectángulo">▭</button>
+            <button class="tool-button" data-tool="ellipse" type="button"
+              aria-label="Elipse" aria-pressed="false" title="Elipse">◯</button>
+            <button class="tool-button" data-tool="fill" type="button"
+              aria-label="Bote de pintura" aria-pressed="false" title="Rellenar">🪣</button>
+          </div>
+          <div class="palette" role="group" aria-label="Colores">
+            <button class="color-choice selected" data-color="#172033" style="--swatch:#172033" aria-label="Negro"></button>
+            <button class="color-choice" data-color="#ef4444" style="--swatch:#ef4444" aria-label="Rojo"></button>
+            <button class="color-choice" data-color="#f59e0b" style="--swatch:#f59e0b" aria-label="Naranja"></button>
+            <button class="color-choice" data-color="#22c55e" style="--swatch:#22c55e" aria-label="Verde"></button>
+            <button class="color-choice" data-color="#3b82f6" style="--swatch:#3b82f6" aria-label="Azul"></button>
+            <button class="color-choice" data-color="#a855f7" style="--swatch:#a855f7" aria-label="Violeta"></button>
+            <button class="color-choice" data-color="#ec4899" style="--swatch:#ec4899" aria-label="Rosa"></button>
+            <button class="color-choice" data-color="#ffffff" style="--swatch:#ffffff" aria-label="Borrador"></button>
+          </div>
+          <div class="tool-row">
+            <label for="brush-size">Grosor</label>
+            <input id="brush-size" type="range" min="1" max="24" value="4">
+            <strong id="brush-size-value">4</strong>
+            <button id="clear-board" class="tool-button" type="button">Limpiar</button>
+          </div>
+        </div>
+        <p id="board-error" class="error-message" role="alert"></p>
+      </section>
+
+      <section class="game-bottom-grid">
+        <section class="panel chat-panel">
+          <button id="chat-toggle" class="floating-toggle chat-toggle"
+            type="button" aria-expanded="false" aria-controls="chat-messages">
+            💬 Chat <span id="chat-toggle-arrow">⌃</span>
+          </button>
+          <div class="section-title">
+            <h3>💬 Chat</h3>
+            <span>Intentá adivinar</span>
+          </div>
+          <div id="chat-messages" class="chat-messages" aria-live="polite"></div>
+          <form id="guess-form" class="chat-form">
+            <input id="guess-input" type="text" maxlength="80"
+              placeholder="Escribí tu respuesta..." autocomplete="off">
+            <button type="submit" aria-label="Enviar respuesta">➤</button>
+          </form>
+          <p id="guess-error" class="error-message" role="alert"></p>
+        </section>
+
+      </section>
+
+      <section class="panel scores-panel">
+        <div class="section-title">
+          <h3>🏆 Puntajes</h3>
+        </div>
+        <div id="score-list" class="score-list"></div>
+      </section>
+
+      <div id="turn-result" class="turn-result hidden" aria-live="polite"></div>
+
+      <section id="final-results" class="final-results hidden" aria-live="polite">
+        <div class="final-results-card">
+          <div class="final-results-icon">🏆</div>
+          <p class="hero-tag">PARTIDA FINALIZADA</p>
+          <h2 id="final-title">¡Resultados!</h2>
+          <p id="final-subtitle">Clasificación final</p>
+          <div id="final-score-list" class="final-score-list"></div>
+          <p id="final-message" class="final-message"></p>
+          <button id="final-rematch" class="primary-button hidden" type="button">🔄 Jugar la revancha</button>
+        </div>
+      </section>
+
+      <button id="game-leave" class="text-button">Salir de la partida</button>
+    </section>
+
+    <footer>
+      <span>DibujAR</span> · Dibujá, adiviná, divertite.
+    </footer>
+  </main>
+
+  <script src="/socket.io/socket.io.js"></script>
+  <script src="/js/multiplayer.js"></script>
+  <script src="/js/canvas.js"></script>
+  <script src="/js/app.js"></script>
+</body>
+</html>
