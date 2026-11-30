@@ -191,6 +191,7 @@ function createWebSocket(io, options = {}) {
 
     if (timers.turn) clearTimeout(timers.turn);
     if (timers.advance) clearTimeout(timers.advance);
+    if (timers.hints) clearTimeout(timers.hints);
 
     gameTimers.delete(gameId);
   }
@@ -211,6 +212,76 @@ function createWebSocket(io, options = {}) {
         return;
       }
     }
+  }
+
+  function getLetterHintTimes(game) {
+    const letterCount = Array.from(game.secretWord.word.normalize('NFC'))
+      .filter(character => /^\p{L}$/u.test(character)).length;
+    const interval = letterCount <= 5 ? 20_000 : 10_000;
+    const lastHintAt = game.turnDurationMs - 10_000;
+    const times = [];
+
+    if (lastHintAt > 0) {
+      for (let time = interval; time < lastHintAt; time += interval) {
+        times.push(time);
+      }
+      times.push(lastHintAt);
+    }
+
+    return times;
+  }
+
+  function emitLetterHint(gameId) {
+    const state = gameEngine.getPublicState(gameId);
+    if (state.status !== 'DRAWING') return;
+
+    const hint = gameEngine.getLetterHintFor(gameId);
+    if (!hint) return;
+
+    // La pista se envía individualmente a cada adivinador, nunca al dibujante.
+    for (const session of sessions.values()) {
+      if (
+        session.code === state.roomCode &&
+        session.playerId !== state.drawerId
+      ) {
+        io.to(session.socketId).emit('game:letter-hint', {
+          gameId,
+          pattern: hint.pattern
+        });
+      }
+    }
+  }
+
+  function scheduleLetterHints(gameId) {
+    const game = gameEngine.games.get(gameId);
+    if (!game || !game.secretWord) return;
+
+    // El patrón inicial se muestra inmediatamente.
+    emitLetterHint(gameId);
+
+    const times = getLetterHintTimes(game);
+    const startedAt = game.turnStartedAt;
+    let index = 0;
+
+    function scheduleNext() {
+      const state = gameEngine.getPublicState(gameId);
+      if (state.status !== 'DRAWING' || index >= times.length) return;
+
+      const timers = gameTimers.get(gameId) || {};
+      timers.hints = setTimeout(() => {
+        const current = gameEngine.getPublicState(gameId);
+        if (current.status !== 'DRAWING') return;
+
+        emitLetterHint(gameId);
+        index += 1;
+        scheduleNext();
+      }, Math.max(0, startedAt + times[index] - Date.now()));
+
+      timers.hints.unref?.();
+      gameTimers.set(gameId, timers);
+    }
+
+    scheduleNext();
   }
 
   function scheduleTurnTimer(gameId) {
@@ -238,6 +309,8 @@ function createWebSocket(io, options = {}) {
 
     const timers = gameTimers.get(gameId) || {};
     if (timers.turn) clearTimeout(timers.turn);
+    if (timers.hints) clearTimeout(timers.hints);
+    delete timers.hints;
 
     const secret = gameEngine.getSecretWordFor(gameId, state.drawerId);
 
@@ -449,6 +522,11 @@ function createWebSocket(io, options = {}) {
             socket.emit('game:secret', { gameId, ...secret });
           }
 
+          if (state.status === 'DRAWING' && state.drawerId !== session.playerId) {
+            const hint = gameEngine.getLetterHintFor(gameId);
+            if (hint) socket.emit('game:letter-hint', { gameId, pattern: hint.pattern });
+          }
+
           const game = gameEngine.games.get(gameId);
           if (game && Array.isArray(game.drawingHistory)) {
             socket.emit('game:drawing-history', {
@@ -457,6 +535,29 @@ function createWebSocket(io, options = {}) {
             });
           }
         }
+      } catch (error) {
+        sendError(callback, error);
+      }
+    });
+
+    socket.on('game:reroll-options', (payload = {}, callback) => {
+      try {
+        const code = socket.data.code;
+        const gameId = code && getGameId(code);
+
+        if (!gameId || payload.gameId !== gameId) {
+          const error = new Error('La partida no existe.');
+          error.code = 'GAME_NOT_FOUND';
+          throw error;
+        }
+
+        gameEngine.rerollOptions({
+          gameId,
+          playerId: socket.data.playerId
+        });
+
+        sendSuccess(callback, {});
+        notifyDrawerOptions(gameId);
       } catch (error) {
         sendError(callback, error);
       }
@@ -485,6 +586,7 @@ function createWebSocket(io, options = {}) {
         sendSuccess(callback, { game: state });
         broadcastGame(gameId);
         scheduleTurnTimer(gameId);
+        scheduleLetterHints(gameId);
       } catch (error) {
         sendError(callback, error);
       }

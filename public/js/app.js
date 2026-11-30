@@ -1,6 +1,31 @@
 (() => {
   const $ = id => document.getElementById(id);
 
+  // Adaptar la partida al espacio visible cuando aparece el teclado móvil.
+  const updateVisibleGameArea = () => {
+    const viewport = window.visualViewport;
+    const height = viewport ? viewport.height : window.innerHeight;
+    const root = document.documentElement;
+    const w = window.innerWidth;
+    const stored = Number(root.dataset.boardH || 0);
+    const storedW = Number(root.dataset.boardW || 0);
+    const keyboardOpen = stored > 0 && w === storedW && stored - height >= 200;
+    if (!keyboardOpen) {
+      root.dataset.boardH = height;
+      root.dataset.boardW = w;
+      root.style.setProperty('--dibujar-board-height', `${height}px`);
+    }
+    const gameScreen = document.getElementById('game-screen');
+    if (gameScreen) gameScreen.classList.toggle('keyboard-open', keyboardOpen);
+  };
+
+  updateVisibleGameArea();
+  window.addEventListener('resize', updateVisibleGameArea);
+  if (window.visualViewport) {
+    window.visualViewport.addEventListener('resize', updateVisibleGameArea);
+    window.visualViewport.addEventListener('scroll', updateVisibleGameArea);
+  }
+
   const screens = {
     home: $('home-screen'),
     lobby: $('lobby-screen'),
@@ -339,6 +364,9 @@
     }
     if (changedGame) {
       $('chat-messages').replaceChildren();
+      $('game-screen').classList.remove('scores-open');
+      $('scores-toggle').setAttribute('aria-expanded', 'false');
+      $('scores-toggle-arrow').textContent = '⌃';
       $('final-results').classList.add('hidden');
       $('game-screen').classList.remove('finished-screen');
     }
@@ -357,6 +385,12 @@
     const isDrawer = game.drawerId === currentPlayerId;
     const isDrawing = game.status === 'DRAWING';
     const choosing = game.status === 'CHOOSING_WORD';
+
+    const letterHints = $('letter-hints');
+    if (changedGame || changedTurn || !isDrawing || isDrawer) {
+      letterHints.textContent = '';
+      letterHints.classList.add('hidden');
+    }
 
     $('game-screen').classList.toggle('choosing-word-screen', choosing);
     $('game-screen').classList.toggle(
@@ -403,7 +437,8 @@
     $('game-screen').classList.remove('tools-open');
     $('tools-toggle').classList.toggle('hidden', !canDraw);
     $('tools-toggle').setAttribute('aria-expanded', 'false');
-    $('tools-toggle').textContent = '🎨 Herramientas';
+    $('tools-toggle').textContent = '🛠️';
+    $('tools-toggle').setAttribute('aria-label', 'Abrir herramientas');
 
     window.drawingBoard.setEnabled(canDraw);
 
@@ -484,6 +519,7 @@
     pendingGameOptions = null;
     const container = $('word-options');
     container.replaceChildren();
+    $('reroll-words').disabled = false;
 
     data.options.forEach(option => {
       const button = document.createElement('button');
@@ -547,6 +583,9 @@
 
   function showTurnResult(data) {
     stopTimer();
+
+    $('letter-hints').textContent = '';
+    $('letter-hints').classList.add('hidden');
 
     const result = $('turn-result');
     const correct = data.reason === 'CORRECT_GUESS';
@@ -678,7 +717,24 @@
     const screen = $('game-screen');
     const open = screen.classList.toggle('tools-open');
     $('tools-toggle').setAttribute('aria-expanded', String(open));
-    $('tools-toggle').textContent = open ? '✕ Cerrar herramientas' : '🎨 Herramientas';
+    $('tools-toggle').textContent = open ? '✕' : '🛠️';
+    $('tools-toggle').setAttribute('aria-label', open ? 'Cerrar herramientas' : 'Abrir herramientas');
+  });
+
+  $('reroll-words').addEventListener('click', async () => {
+    if (!currentGame || currentGame.status !== 'CHOOSING_WORD' ||
+        currentGame.drawerId !== currentPlayerId) return;
+
+    const button = $('reroll-words');
+    button.disabled = true;
+    try {
+      await window.multiplayer.emit('game:reroll-options', {
+        gameId: currentGame.id
+      });
+    } catch (error) {
+      button.disabled = false;
+      setError('board-error', error.message);
+    }
   });
 
   $('chat-toggle').addEventListener('click', () => {
@@ -692,6 +748,13 @@
 
     $('chat-toggle').setAttribute('aria-expanded', String(open));
     $('chat-toggle-arrow').textContent = open ? '⌄' : '⌃';
+  });
+
+  $('scores-toggle').addEventListener('click', () => {
+    const screen = $('game-screen');
+    const open = screen.classList.toggle('scores-open');
+    $('scores-toggle').setAttribute('aria-expanded', String(open));
+    $('scores-toggle-arrow').textContent = open ? '⌄' : '⌃';
   });
 
   document.querySelectorAll('.color-choice').forEach(button => {
@@ -767,6 +830,16 @@
 
   window.multiplayer.on('game:options', renderOptions);
   window.multiplayer.on('game:secret', renderSecret);
+
+  window.multiplayer.on('game:letter-hint', data => {
+    if (!data || typeof data.pattern !== 'string' || !currentGame ||
+        data.gameId !== currentGame.id || currentGame.status !== 'DRAWING' ||
+        currentGame.drawerId === currentPlayerId) return;
+
+    const node = $('letter-hints');
+    node.textContent = data.pattern;
+    node.classList.remove('hidden');
+  });
 
   window.multiplayer.on('game:draw', data => {
     window.drawingBoard.receive(data);

@@ -24,7 +24,17 @@
       this.previewPoint = null;
       this.lastDrawPoint = null;
 
-      this.canvas.addEventListener('pointerdown', event => this.onPointerDown(event));
+      this.canvas.addEventListener('pointerdown', event => {
+        if (this.enabled) {
+          const screen = document.getElementById('game-screen');
+          const toggle = document.getElementById('tools-toggle');
+          screen.classList.remove('tools-open');
+          toggle.setAttribute('aria-expanded', 'false');
+          toggle.textContent = '🛠️';
+          toggle.setAttribute('aria-label', 'Abrir herramientas');
+        }
+        this.onPointerDown(event);
+      });
       this.canvas.addEventListener('pointermove', event => this.onPointerMove(event));
       this.canvas.addEventListener('pointerup', event => this.onPointerUp(event));
       this.canvas.addEventListener('pointercancel', event => this.onPointerUp(event));
@@ -315,6 +325,7 @@
       if (event.type === 'fill') {
         this.lastDrawPoint = null;
         this.floodFill(event.x, event.y, event.color);
+        this.updateSurroundColor();
         return;
       }
 
@@ -369,6 +380,11 @@
     }
 
     redraw(preview = false) {
+      this.redrawInner(preview);
+      if (!preview) this.updateSurroundColor();
+    }
+
+    redrawInner(preview = false) {
       this.paintBackground();
       this.lastDrawPoint = null;
 
@@ -385,6 +401,23 @@
           thickness: this.thickness
         });
       }
+    }
+
+    updateSurroundColor() {
+      try {
+        const w = this.width;
+        const h = this.height;
+        const pts = [[2, 2], [w - 3, 2], [2, h - 3], [w - 3, h - 3]];
+        const counts = {};
+        let best = null;
+        for (const p of pts) {
+          const d = this.ctx.getImageData(p[0], p[1], 1, 1).data;
+          const key = 'rgb(' + d[0] + ', ' + d[1] + ', ' + d[2] + ')';
+          counts[key] = (counts[key] || 0) + 1;
+          if (!best || counts[key] > counts[best]) best = key;
+        }
+        document.documentElement.style.setProperty('--dibujar-board-bg', best);
+      } catch (error) {}
     }
 
     restore(history, gameId) {

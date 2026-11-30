@@ -381,3 +381,125 @@ describe('GameEngine - reglas de partida', () => {
     expect(normalizeAnswer('  CASA   GRANDE ')).toBe('casa grande');
   });
 });
+
+
+describe('GameEngine - renovación de opciones y pistas', () => {
+  const makeRoom = () => ({
+    code: 'XYZ234',
+    status: 'PLAYING',
+    players: [
+      { id: 'p1', name: 'Dibujante', connected: true, score: 0 },
+      { id: 'p2', name: 'Adivinador', connected: true, score: 0 }
+    ]
+  });
+
+  const makeEngine = words => new GameEngine({
+    words,
+    random: () => 0,
+    randomIndex: () => 0,
+    turnDurationMs: 60_000
+  });
+
+  it('renueva las tres opciones sin repetir las recién descartadas', () => {
+    const words = Array.from({ length: 9 }, (_, index) => ({
+      id: `word-${index}`,
+      word: `palabra${index}`,
+      category: 'Prueba'
+    }));
+    const testEngine = makeEngine(words);
+    const game = testEngine.start({ room: makeRoom(), now: 1000 });
+    const previous = testEngine.getOptionsFor(game.id, 'p1').map(option => option.id);
+
+    const renewed = testEngine.rerollOptions({
+      gameId: game.id,
+      playerId: 'p1'
+    });
+
+    expect(renewed).toHaveLength(3);
+    expect(new Set(renewed.map(option => option.id)).size).toBe(3);
+    expect(renewed.some(option => previous.includes(option.id))).toBe(false);
+    expect(testEngine.getPublicState(game.id).status).toBe('CHOOSING_WORD');
+  });
+
+  it('impide que otro jugador renueve las opciones', () => {
+    const words = Array.from({ length: 6 }, (_, index) => ({
+      id: `word-${index}`,
+      word: `palabra${index}`,
+      category: 'Prueba'
+    }));
+    const testEngine = makeEngine(words);
+    const game = testEngine.start({ room: makeRoom() });
+
+    expect(() => testEngine.rerollOptions({
+      gameId: game.id,
+      playerId: 'p2'
+    })).toThrowError('Solo el dibujante puede cambiar las opciones.');
+  });
+
+  it('muestra guiones al inicio y revela letras de palabras cortas', () => {
+    const testEngine = makeEngine([
+      { id: 'short', word: 'gato', category: 'Prueba' },
+      { id: 'other1', word: 'mesa', category: 'Prueba' },
+      { id: 'other2', word: 'silla', category: 'Prueba' }
+    ]);
+    const game = testEngine.start({ room: makeRoom(), now: 1000 });
+    testEngine.chooseWord({
+      gameId: game.id, playerId: 'p1', wordId: 'short', now: 1000
+    });
+
+    const initial = testEngine.getLetterHintFor(game.id, 1000).pattern.split(' ');
+    const first = testEngine.getLetterHintFor(game.id, 21_000).pattern.split(' ');
+    const second = testEngine.getLetterHintFor(game.id, 41_000).pattern.split(' ');
+    const final = testEngine.getLetterHintFor(game.id, 51_000).pattern.split(' ');
+
+    expect(initial).toEqual(['_', '_', '_', '_']);
+    expect(first.filter(char => char !== '_')).toHaveLength(1);
+    expect(second.filter(char => char !== '_')).toHaveLength(2);
+    expect(final.filter(char => char !== '_')).toHaveLength(3);
+    expect(first.every((char, index) => char === '_' || second[index] === char)).toBe(true);
+    expect(second.every((char, index) => char === '_' || final[index] === char)).toBe(true);
+    expect(final.filter(char => char === '_')).toHaveLength(1);
+  });
+
+  it('revela letras más rápido en palabras largas y nunca muestra la palabra completa', () => {
+    const testEngine = makeEngine([
+      { id: 'long', word: 'elefante', category: 'Prueba' },
+      { id: 'other1', word: 'jirafa', category: 'Prueba' },
+      { id: 'other2', word: 'hipopotamo', category: 'Prueba' }
+    ]);
+    const game = testEngine.start({ room: makeRoom(), now: 1000 });
+    testEngine.chooseWord({
+      gameId: game.id, playerId: 'p1', wordId: 'long', now: 1000
+    });
+
+    const first = testEngine.getLetterHintFor(game.id, 11_000).pattern.split(' ');
+    const later = testEngine.getLetterHintFor(game.id, 51_000).pattern.split(' ');
+
+    expect(first.filter(char => char !== '_')).toHaveLength(1);
+    expect(later.filter(char => char !== '_')).toHaveLength(5);
+    expect(later.filter(char => char === '_').length).toBeGreaterThanOrEqual(1);
+    expect(first.every((char, index) => char === '_' || later[index] === char)).toBe(true);
+  });
+
+  it('conserva los espacios entre palabras en las pistas', () => {
+    const testEngine = makeEngine([
+      { id: 'phrase', word: 'pan árabe', category: 'Prueba' },
+      { id: 'other1', word: 'mesa grande', category: 'Prueba' },
+      { id: 'other2', word: 'casa roja', category: 'Prueba' }
+    ]);
+    const game = testEngine.start({ room: makeRoom(), now: 1000 });
+    testEngine.chooseWord({
+      gameId: game.id, playerId: 'p1', wordId: 'phrase', now: 1000
+    });
+
+    expect(testEngine.getLetterHintFor(game.id, 1000).pattern).toContain(' ');
+    const finalHint = testEngine.getLetterHintFor(game.id, 51_000).pattern;
+    expect(finalHint).toContain(' ');
+    expect(finalHint).toContain('_');
+
+    const originalLetters = Array.from('pan árabe');
+    const hintedLetters = finalHint.split(' ').filter(char => /^\p{L}$/u.test(char));
+    expect(hintedLetters).toHaveLength(5);
+    expect(hintedLetters.every(char => originalLetters.includes(char))).toBe(true);
+  });
+});

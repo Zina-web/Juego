@@ -2,7 +2,7 @@
 <html lang="es">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, interactive-widget=resizes-content">
   <meta name="theme-color" content="#111827">
   <meta name="description" content="DibujAR: dibujá, adiviná y divertite con tus amigos.">
   <title>DibujAR — Dibujá y adiviná</title>
@@ -113,6 +113,7 @@
           <h3>Elegí una palabra para dibujar</h3>
           <p>Solo vos podés ver estas opciones.</p>
           <div id="word-options" class="word-options"></div>
+          <button id="reroll-words" class="reroll-words" type="button">🔄 Otras palabras</button>
         </div>
         <div id="secret-word-panel" class="hidden">
           <span class="small-label">TU PALABRA SECRETA</span>
@@ -122,6 +123,7 @@
           <strong>🤔 ¡Adiviná el dibujo!</strong>
           <span>Escribí tu respuesta en el chat.</span>
         </div>
+        <div id="letter-hints" class="letter-hints hidden" aria-live="polite" aria-label="Pistas de letras"></div>
       </section>
 
       <section class="board-panel panel">
@@ -140,8 +142,8 @@
         </div>
 
         <button id="tools-toggle" class="floating-toggle tools-toggle"
-          type="button" aria-expanded="false" aria-controls="drawing-toolbar">
-          🎨 Herramientas
+          type="button" aria-label="Abrir herramientas" title="Herramientas"
+          aria-expanded="false" aria-controls="drawing-toolbar">🛠️
         </button>
         <div id="drawing-toolbar" class="drawing-toolbar">
           <div class="tool-palette" role="group" aria-label="Herramientas de dibujo">
@@ -166,6 +168,20 @@
             <button class="color-choice" data-color="#3b82f6" style="--swatch:#3b82f6" aria-label="Azul"></button>
             <button class="color-choice" data-color="#a855f7" style="--swatch:#a855f7" aria-label="Violeta"></button>
             <button class="color-choice" data-color="#ec4899" style="--swatch:#ec4899" aria-label="Rosa"></button>
+            <button class="color-choice" data-color="#facc15" style="--swatch:#facc15" aria-label="Amarillo"></button>
+            <button class="color-choice" data-color="#d97706" style="--swatch:#d97706" aria-label="Dorado"></button>
+            <button class="color-choice" data-color="#38bdf8" style="--swatch:#38bdf8" aria-label="Celeste"></button>
+            <button class="color-choice" data-color="#14b8a6" style="--swatch:#14b8a6" aria-label="Turquesa"></button>
+            <button class="color-choice" data-color="#1e3a8a" style="--swatch:#1e3a8a" aria-label="Azul marino"></button>
+            <button class="color-choice" data-color="#84cc16" style="--swatch:#84cc16" aria-label="Verde lima"></button>
+            <button class="color-choice" data-color="#166534" style="--swatch:#166534" aria-label="Verde oscuro"></button>
+            <button class="color-choice" data-color="#fb7185" style="--swatch:#fb7185" aria-label="Coral"></button>
+            <button class="color-choice" data-color="#fda4af" style="--swatch:#fda4af" aria-label="Salmón"></button>
+            <button class="color-choice" data-color="#c026d3" style="--swatch:#c026d3" aria-label="Magenta"></button>
+            <button class="color-choice" data-color="#92400e" style="--swatch:#92400e" aria-label="Marrón"></button>
+            <button class="color-choice" data-color="#d6b48c" style="--swatch:#d6b48c" aria-label="Beige"></button>
+            <button class="color-choice" data-color="#9ca3af" style="--swatch:#9ca3af" aria-label="Gris"></button>
+            <button class="color-choice" data-color="#4b5563" style="--swatch:#4b5563" aria-label="Gris oscuro"></button>
             <button class="color-choice" data-color="#ffffff" style="--swatch:#ffffff" aria-label="Borrador"></button>
           </div>
           <div class="tool-row">
@@ -200,9 +216,10 @@
       </section>
 
       <section class="panel scores-panel">
-        <div class="section-title">
-          <h3>🏆 Puntajes</h3>
-        </div>
+        <button id="scores-toggle" class="floating-toggle scores-toggle"
+          type="button" aria-expanded="false" aria-controls="score-list">
+          🏆 Puntajes <span id="scores-toggle-arrow">⌃</span>
+        </button>
         <div id="score-list" class="score-list"></div>
       </section>
 

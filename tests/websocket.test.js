@@ -767,4 +767,52 @@ describe('WebSocket - integración multijugador', () => {
     expect(rematch.room.players).toHaveLength(2);
   });
 
+
+  it('permite renovar las opciones solo al dibujante', async () => {
+    const first = await connectClient();
+    const second = await connectClient();
+
+    const created = await emitAck(first, 'room:create', {
+      name: 'Dibujante'
+    });
+    await emitAck(second, 'room:join', {
+      code: created.room.code,
+      name: 'Adivinador'
+    });
+
+    let optionsReceivedBySecond = 0;
+    second.on('game:options', () => {
+      optionsReceivedBySecond += 1;
+    });
+
+    const initialPromise = new Promise(resolve => {
+      first.once('game:options', resolve);
+    });
+    const started = await emitAck(first, 'room:start', {
+      code: created.room.code
+    });
+    const initial = await initialPromise;
+
+    const renewedPromise = new Promise(resolve => {
+      first.once('game:options', resolve);
+    });
+    const result = await emitAck(first, 'game:reroll-options', {
+      gameId: started.game.id
+    });
+    const renewed = await renewedPromise;
+
+    expect(result.ok).toBe(true);
+    expect(renewed.options).toHaveLength(3);
+    expect(renewed.options.some(option =>
+      initial.options.some(previous => previous.id === option.id)
+    )).toBe(false);
+    expect(optionsReceivedBySecond).toBe(0);
+
+    const unauthorized = await emitAck(second, 'game:reroll-options', {
+      gameId: started.game.id
+    });
+    expect(unauthorized.ok).toBe(false);
+    expect(unauthorized.error).toBe('NOT_DRAWER');
+  });
+
 });

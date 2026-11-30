@@ -64,17 +64,26 @@ class GameEngine {
 
   }
 
-  selectOptions(usedWordIds = new Set()) {
+  selectOptions(usedWordIds = new Set(), excludedIds = new Set()) {
     const selectedOptions = [];
     const selectedIds = new Set();
 
     while (selectedOptions.length < 3) {
-      // Primero se usan palabras que todavía no aparecieron en la partida.
+      // Prioriza palabras nuevas y evita las opciones recién descartadas.
       let candidates = this.words.filter(entry =>
-        !usedWordIds.has(entry.id) && !selectedIds.has(entry.id)
+        !usedWordIds.has(entry.id) &&
+        !selectedIds.has(entry.id) &&
+        !excludedIds.has(entry.id)
       );
 
-      // Si quedan menos de tres, se completa reciclando palabras anteriores.
+      // Si se agotaron las nuevas, recicla otras palabras antes de repetir.
+      if (candidates.length === 0) {
+        candidates = this.words.filter(entry =>
+          !selectedIds.has(entry.id) && !excludedIds.has(entry.id)
+        );
+      }
+
+      // Con un banco muy pequeño puede ser inevitable repetir alguna opción.
       if (candidates.length === 0) {
         candidates = this.words.filter(entry => !selectedIds.has(entry.id));
       }
@@ -169,6 +178,18 @@ class GameEngine {
     }
 
     game.secretWord = selected;
+
+    const hintCharacters = Array.from(selected.word.normalize('NFC'));
+    game.hintPositions = hintCharacters
+      .map((character, index) => /^\p{L}$/u.test(character) ? index : -1)
+      .filter(index => index !== -1);
+
+    for (let i = game.hintPositions.length - 1; i > 0; i--) {
+      const j = Math.floor(Math.random() * (i + 1));
+      [game.hintPositions[i], game.hintPositions[j]] =
+        [game.hintPositions[j], game.hintPositions[i]];
+    }
+
     game.options = null;
     game.status = 'DRAWING';
     game.turnStartedAt = now;
@@ -185,6 +206,64 @@ class GameEngine {
     }
 
     return game.options.map(option => ({ ...option }));
+  }
+
+  rerollOptions({ gameId, playerId }) {
+    const game = this.getGame(gameId);
+
+    if (game.status !== 'CHOOSING_WORD') {
+      throw this.error('NOT_CHOOSING', 'Ahora no se están eligiendo palabras.');
+    }
+
+    if (game.drawerId !== playerId) {
+      throw this.error('NOT_DRAWER', 'Solo el dibujante puede cambiar las opciones.');
+    }
+
+    const excludedIds = new Set((game.options || []).map(option => option.id));
+    game.options = this.selectOptions(game.usedWordIds, excludedIds);
+
+    return game.options.map(option => ({ ...option }));
+  }
+
+  getLetterHintFor(gameId, now = Date.now()) {
+    const game = this.getGame(gameId);
+
+    if (game.status !== 'DRAWING' || !game.secretWord) return null;
+
+    const characters = Array.from(game.secretWord.word.normalize('NFC'));
+    const letterPositions = [];
+
+    characters.forEach((character, index) => {
+      if (/^\p{L}$/u.test(character)) letterPositions.push(index);
+    });
+
+    const interval = letterPositions.length <= 5 ? 20_000 : 10_000;
+    const lastHintAt = game.turnDurationMs - 10_000;
+    const hintTimes = [];
+
+    if (lastHintAt > 0) {
+      for (let time = interval; time < lastHintAt; time += interval) {
+        hintTimes.push(time);
+      }
+      hintTimes.push(lastHintAt);
+    }
+
+    const elapsed = Math.max(0, now - game.turnStartedAt);
+    const revealedCount = Math.min(
+      Math.max(0, letterPositions.length - 1),
+      hintTimes.filter(time => elapsed >= time).length
+    );
+
+    const hintOrder = game.hintPositions || letterPositions;
+    const revealed = new Set(hintOrder.slice(0, revealedCount));
+    const letterSet = new Set(letterPositions);
+
+    return {
+      pattern: characters.map((character, index) => {
+        if (!letterSet.has(index)) return character;
+        return revealed.has(index) ? character : '_';
+      }).join(' ')
+    };
   }
 
   submitGuess({ gameId, playerId, guess, now = Date.now() }) {

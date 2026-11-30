@@ -2198,3 +2198,401 @@ html, body {
   right: auto !important;
   bottom: auto !important;
 }
+
+
+/* ===== AJUSTE DE HERRAMIENTAS, MARCADOR Y PISTAS ===== */
+#game-screen .tools-toggle {
+  position: fixed !important;
+  top: calc(env(safe-area-inset-top) + 78px) !important;
+  right: 8px !important;
+  left: auto !important;
+  bottom: auto !important;
+  z-index: 82 !important;
+}
+
+#game-screen #drawing-toolbar {
+  position: fixed !important;
+  top: calc(env(safe-area-inset-top) + 128px) !important;
+  right: 8px !important;
+  left: auto !important;
+  bottom: auto !important;
+  z-index: 81 !important;
+}
+
+#game-screen > .scores-panel {
+  position: fixed !important;
+  top: calc(env(safe-area-inset-top) + 185px) !important;
+  left: 8px !important;
+  right: auto !important;
+  z-index: 60 !important;
+}
+
+#game-screen .letter-hints {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  width: 100%;
+  min-height: 38px;
+  margin: 8px auto 12px;
+  padding: 7px 10px;
+  border: 1px solid rgba(255,255,255,.15);
+  border-radius: 10px;
+  background: rgba(20,25,40,.92);
+  color: #fff;
+  font-size: clamp(17px, 4.5vw, 23px);
+  font-weight: 800;
+  letter-spacing: .12em;
+  line-height: 1.5;
+  text-align: center;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+#game-screen .letter-hints.hidden {
+  display: none !important;
+}
+
+#game-screen .reroll-words {
+  display: block;
+  width: min(100%, 230px);
+  margin: 12px auto 2px;
+  padding: 10px 14px;
+  border: 1px solid rgba(255,255,255,.2);
+  border-radius: 10px;
+  background: rgba(255,255,255,.09);
+  color: inherit;
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+#game-screen .reroll-words:disabled {
+  opacity: .55;
+  cursor: wait;
+}
+
+@media (max-width: 600px) {
+  #game-screen .tools-toggle {
+    top: calc(env(safe-area-inset-top) + 78px) !important;
+    right: 8px !important;
+  }
+
+  #game-screen #drawing-toolbar {
+    top: calc(env(safe-area-inset-top) + 128px) !important;
+    right: 8px !important;
+  }
+
+  #game-screen > .scores-panel {
+    top: calc(env(safe-area-inset-top) + 185px) !important;
+    left: 8px !important;
+  }
+}
+
+/* Pistas junto al recuadro de adivinanza */
+#game-screen:not(.choosing-word-screen) .word-panel {
+  display: flex !important;
+  align-items: center !important;
+  gap: 10px !important;
+  width: auto !important;
+  max-width: calc(100vw - 16px) !important;
+}
+
+#game-screen #guessing-hint {
+  flex: 0 1 auto;
+  min-width: 0;
+}
+
+#game-screen .letter-hints {
+  flex: 1 1 auto;
+  width: auto !important;
+  min-width: 90px;
+  max-width: 220px;
+  margin: 0 !important;
+  padding: 6px 9px !important;
+}
+
+@media (max-width: 380px) {
+  #game-screen:not(.choosing-word-screen) .word-panel {
+    gap: 5px !important;
+  }
+
+  #game-screen .letter-hints {
+    min-width: 75px;
+    font-size: 15px !important;
+  }
+}
+
+
+/* Puntajes ocultables: comienzan cerrados en cada partida */
+#game-screen > .scores-panel {
+  display: block !important;
+  width: max-content !important;
+  max-width: min(155px, 45vw) !important;
+  max-height: none !important;
+  overflow: visible !important;
+  padding: 0 !important;
+  border: 0 !important;
+  background: transparent !important;
+  box-shadow: none !important;
+  backdrop-filter: none !important;
+}
+
+#game-screen .scores-toggle {
+  position: static !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 7px !important;
+  min-height: 34px !important;
+  padding: 7px 11px !important;
+  border: 1px solid rgba(255,255,255,.22) !important;
+  border-radius: 11px !important;
+  background: rgba(20,25,40,.72) !important;
+  color: #fff !important;
+  font-size: 11px !important;
+  box-shadow: 0 3px 12px rgba(0,0,0,.15) !important;
+}
+
+#game-screen > .scores-panel #score-list {
+  display: none !important;
+  width: 100% !important;
+  max-height: min(30dvh, 230px) !important;
+  margin-top: 6px !important;
+  padding: 7px !important;
+  overflow-y: auto !important;
+  border: 1px solid rgba(255,255,255,.18) !important;
+  border-radius: 11px !important;
+  background: rgba(20,25,40,.88) !important;
+  backdrop-filter: blur(8px);
+}
+
+#game-screen.scores-open > .scores-panel #score-list {
+  display: grid !important;
+}
+
+/* Recuadros de adivinanza y pistas más translúcidos */
+#game-screen:not(.choosing-word-screen) .word-panel {
+  background: rgba(20,25,35,.66) !important;
+  backdrop-filter: blur(5px);
+}
+
+#game-screen .letter-hints {
+  background: rgba(20,25,40,.68) !important;
+  border-color: rgba(255,255,255,.12) !important;
+  backdrop-filter: blur(5px);
+}
+
+@media (max-width: 600px) {
+  #game-screen > .scores-panel {
+    max-width: min(145px, 45vw) !important;
+  }
+}
+
+/* Chat: texto más grande y legible */
+#game-screen .chat-message {
+  font-size: 14px !important;
+  line-height: 1.4 !important;
+  padding: 8px 10px !important;
+}
+
+#game-screen .chat-form input {
+  font-size: 14px !important;
+}
+
+#game-screen .chat-form button {
+  font-size: 19px !important;
+}
+
+/* Herramientas: panel horizontal anclado a la derecha,
+   desplegado hacia la izquierda sin invadir el marcador */
+#game-screen #drawing-toolbar {
+  position: fixed !important;
+  top: calc(env(safe-area-inset-top) + 128px) !important;
+  right: 8px !important;
+  left: auto !important;
+  width: min(250px, calc(100vw - 170px)) !important;
+  max-width: 250px !important;
+  max-height: 55dvh !important;
+  overflow-y: auto !important;
+  box-sizing: border-box !important;
+  padding: 10px !important;
+  border-radius: 13px !important;
+  z-index: 81 !important;
+}
+
+#game-screen #drawing-toolbar .tool-palette {
+  grid-template-columns: repeat(6, minmax(0, 1fr)) !important;
+  gap: 5px !important;
+}
+
+#game-screen #drawing-toolbar .tool-palette .tool-button {
+  min-width: 0 !important;
+  min-height: 34px !important;
+  padding: 4px 2px !important;
+}
+
+#game-screen #drawing-toolbar .palette {
+  display: grid !important;
+  grid-template-columns: repeat(auto-fit, 27px) !important;
+  justify-content: space-between !important;
+  gap: 7px !important;
+}
+
+#game-screen #drawing-toolbar .color-choice {
+  width: 27px !important;
+  height: 27px !important;
+}
+
+#game-screen #drawing-toolbar .tool-row {
+  flex-wrap: wrap;
+  gap: 7px !important;
+}
+
+@media (max-width: 380px) {
+  #game-screen #drawing-toolbar {
+    width: calc(100vw - 170px) !important;
+    padding: 7px !important;
+  }
+
+  #game-screen .chat-message,
+  #game-screen .chat-form input {
+    font-size: 14px !important;
+  }
+}
+
+
+/* Ajustar la partida al área visible sobre el teclado virtual */
+#game-screen {
+  top: 0 !important;
+  bottom: 0 !important;
+  height: auto !important;
+  max-height: none !important;
+}
+
+
+/* La pizarra conserva su altura al abrir el teclado */
+#game-screen .board-panel {
+  bottom: auto !important;
+  height: var(--dibujar-board-height, 100dvh) !important;
+}
+
+/* recuadro compacto con teclado */
+#game-screen.keyboard-open:not(.choosing-word-screen) .word-panel {
+  padding: 4px 8px !important;
+  min-height: 0 !important;
+}
+#game-screen.keyboard-open:not(.choosing-word-screen) #guessing-hint {
+  display: none !important;
+}
+#game-screen.keyboard-open:not(.choosing-word-screen) .word-panel:has(#letter-hints.hidden):has(#secret-word-panel.hidden) {
+  display: none !important;
+}
+
+/* teclado abierto: pizarra completa y chat compacto */
+#game-screen.keyboard-open .board-panel {
+  top: 0 !important;
+  bottom: 0 !important;
+  height: auto !important;
+  background: #111827 !important;
+}
+#game-screen.keyboard-open .canvas-wrap {
+  top: 68px !important;
+  bottom: 76px !important;
+  left: 0 !important;
+  right: 0 !important;
+  width: auto !important;
+  height: auto !important;
+  display: flex !important;
+  justify-content: center !important;
+  align-items: center !important;
+  background: transparent !important;
+}
+#game-screen.keyboard-open #drawing-canvas {
+  width: auto !important;
+  height: 100% !important;
+  max-width: 100% !important;
+  aspect-ratio: 9 / 16 !important;
+  background: #fff;
+}
+#game-screen.keyboard-open .chat-messages,
+#game-screen.keyboard-open .chat-panel .section-title {
+  display: none !important;
+}
+#game-screen.keyboard-open .chat-panel {
+  padding: 8px !important;
+}
+
+/* teclado abierto v2: todo flotando sobre la pizarra */
+#game-screen.keyboard-open .game-heading {
+  left: 10px !important;
+  right: auto !important;
+  width: auto !important;
+  padding: 0 !important;
+  background: transparent !important;
+  border: 0 !important;
+  box-shadow: none !important;
+  backdrop-filter: none !important;
+}
+#game-screen.keyboard-open .game-heading-row > div:first-child {
+  display: none !important;
+}
+#game-screen.keyboard-open .scores-panel,
+#game-screen.keyboard-open > .scores-panel {
+  display: none !important;
+}
+#game-screen.keyboard-open .canvas-wrap {
+  top: 0 !important;
+  bottom: 116px !important;
+}
+
+/* teclado abierto v3: chat solo con barra de escribir */
+#game-screen.keyboard-open #chat-messages,
+#game-screen.keyboard-open .chat-panel .section-title,
+#game-screen.keyboard-open #guess-error:empty {
+  display: none !important;
+}
+#game-screen.keyboard-open .chat-panel {
+  padding: 8px !important;
+  min-height: 0 !important;
+  height: auto !important;
+}
+#game-screen.keyboard-open .chat-form {
+  margin: 0 !important;
+}
+
+
+/* teclado abierto v4: fondo que acompaña a la pizarra */
+#game-screen.keyboard-open .board-panel {
+  background: var(--dibujar-board-bg, #ffffff) !important;
+}
+#game-screen.keyboard-open #game-timer,
+#game-screen.keyboard-open #chat-toggle {
+  background: rgba(17, 24, 39, .9) !important;
+  color: #ffffff !important;
+}
+#game-screen.keyboard-open .chat-panel {
+  background: rgba(17, 24, 39, .94) !important;
+}
+
+/* teclado abierto v5: botón salir legible */
+#game-screen.keyboard-open #game-leave {
+  background: rgba(17, 24, 39, .9) !important;
+  color: #ffffff !important;
+  border-radius: 10px !important;
+  padding: 6px 10px !important;
+}
+
+/* teclado abierto v6: pista centrada arriba */
+#game-screen.keyboard-open:not(.choosing-word-screen) .word-panel {
+  position: fixed !important;
+  top: max(8px, env(safe-area-inset-top)) !important;
+  left: 50% !important;
+  right: auto !important;
+  bottom: auto !important;
+  transform: translateX(-50%) !important;
+  margin: 0 !important;
+  width: auto !important;
+  max-width: calc(100vw - 210px) !important;
+  z-index: 16 !important;
+}
