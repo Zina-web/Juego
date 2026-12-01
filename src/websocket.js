@@ -22,7 +22,7 @@ function createWebSocket(io, options = {}) {
   'color', 'thickness', 'pressure', 'shape'
 ]);
 
-  const defaultMaxPlayers = options.maxPlayers ?? 2;
+  const defaultMaxPlayers = options.maxPlayers ?? 8;
   const minPlayers = options.minPlayers ?? 2;
   const interTurnDelayMs = options.interTurnDelayMs ?? 3000;
 
@@ -386,6 +386,22 @@ function createWebSocket(io, options = {}) {
     advanceTimer.unref?.();
     timers.advance = advanceTimer;
     gameTimers.set(gameId, timers);
+  }
+
+  function connectedIds(code) {
+    return (manager.getRoom(code)?.players || [])
+      .filter(player => player.connected)
+      .map(player => player.id);
+  }
+
+  // El chat de quienes ya adivinaron no lo ve quien todavía está adivinando.
+  function emitToSolvers(state, event, data) {
+    for (const session of sessions.values()) {
+      if (session.code === state.roomCode &&
+          (session.playerId === state.drawerId || state.guessedIds.includes(session.playerId))) {
+        io.to(session.socketId).emit(event, data);
+      }
+    }
   }
 
   io.on('connection', socket => {
@@ -893,17 +909,40 @@ function createWebSocket(io, options = {}) {
         const result = gameEngine.submitGuess({
           gameId,
           playerId: socket.data.playerId,
-          guess
+          guess,
+          connectedIds: connectedIds(code)
         });
 
-        if (result.correct) {
+        const guesserName = manager.getRoom(code)?.players
+          .find(item => item.id === socket.data.playerId)?.name || 'Jugador';
+
+        if (result.alreadyGuessed) {
+          emitToSolvers(gameEngine.getPublicState(gameId), 'game:chat-message', {
+            playerId: socket.data.playerId,
+            name: `✅ ${guesserName}`,
+            message: guess
+          });
+          sendSuccess(callback, { correct: false, alreadyGuessed: true });
+        } else if (result.correct) {
           sendSuccess(callback, {
             correct: true,
             points: result.points,
             drawerPoints: result.drawerPoints
           });
 
-          finishTurn(gameId, 'CORRECT_GUESS', result);
+          const state = gameEngine.getPublicState(gameId);
+          io.to(`room:${code}`).emit('game:player-guessed', {
+            gameId,
+            players: state.players,
+            guessedIds: state.guessedIds
+          });
+          io.to(`room:${code}`).emit('game:chat-message', {
+            playerId: null,
+            name: 'Aviso',
+            message: `${guesserName} adivinó la palabra (+${result.points} puntos)`
+          });
+
+          if (result.turnComplete) finishTurn(gameId, 'CORRECT_GUESS', result);
         } else if (result.expired) {
           sendSuccess(callback, {
             correct: false,
@@ -944,6 +983,12 @@ function createWebSocket(io, options = {}) {
       try {
         manager.disconnectPlayer({ code, playerId });
         broadcastRoom(code);
+
+        // Si quienes siguen conectados ya adivinaron, no hace falta esperar.
+        const gameId = getGameId(code);
+        if (gameId && gameEngine.completeIfAllGuessed({ gameId, connectedIds: connectedIds(code) })) {
+          finishTurn(gameId, 'CORRECT_GUESS');
+        }
       } catch {
         // La sala pudo haber expirado.
       }

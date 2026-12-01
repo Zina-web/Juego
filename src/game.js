@@ -158,7 +158,9 @@ class GameEngine {
       drawingHistory: [],
       turnDurationMs: this.turnDurationMs,
       createdAt: now,
-      completedReason: null
+      completedReason: null,
+      guessedIds: [],
+      turnPoints: {}
     };
 
     this.games.set(game.id, game);
@@ -290,7 +292,27 @@ class GameEngine {
     };
   }
 
-  submitGuess({ gameId, playerId, guess, now = Date.now() }) {
+  allGuessed(game, connectedIds) {
+    if (game.guessedIds.length === 0) return false;
+    return game.players
+      .filter(p => p.id !== game.drawerId && (!connectedIds || connectedIds.includes(p.id)))
+      .every(p => game.guessedIds.includes(p.id));
+  }
+
+  completeTurn(game, reason, now) {
+    game.status = 'TURN_COMPLETE';
+    game.completedReason = reason;
+    game.completedAt = now;
+  }
+
+  completeIfAllGuessed({ gameId, connectedIds, now = Date.now() }) {
+    const game = this.getGame(gameId);
+    if (game.status !== 'DRAWING' || !this.allGuessed(game, connectedIds)) return false;
+    this.completeTurn(game, 'CORRECT_GUESS', now);
+    return true;
+  }
+
+  submitGuess({ gameId, playerId, guess, connectedIds, now = Date.now() }) {
     const game = this.getGame(gameId);
 
     if (game.status !== 'DRAWING') {
@@ -312,6 +334,10 @@ class GameEngine {
         expired: true,
         game: this.getPublicState(gameId)
       };
+    }
+
+    if (game.guessedIds.includes(playerId)) {
+      return { correct: false, expired: false, alreadyGuessed: true };
     }
 
     const correct = normalizeAnswer(guess) === normalizeAnswer(game.secretWord.word);
@@ -345,12 +371,15 @@ class GameEngine {
     guesser.score += points;
     drawer.score += drawerPoints;
 
-    game.status = 'TURN_COMPLETE';
-    game.completedReason = 'CORRECT_GUESS';
-    game.completedAt = now;
+    game.guessedIds.push(playerId);
+    game.turnPoints[playerId] = points;
+    game.turnPoints[drawer.id] = (game.turnPoints[drawer.id] || 0) + drawerPoints;
+
+    const turnComplete = this.completeIfAllGuessed({ gameId, connectedIds, now });
 
     return {
       correct: true,
+      turnComplete,
       points,
       drawerPoints,
       game: this.getPublicState(gameId)
@@ -398,6 +427,8 @@ class GameEngine {
     game.status = 'CHOOSING_WORD';
     game.options = this.selectOptions(game.usedWordIds);
     game.rerollUsed = false;
+    game.guessedIds = [];
+    game.turnPoints = {};
     game.chooseDeadline = Date.now() + CHOOSE_TIME_MS;
     game.secretWord = null;
     game.deadline = null;
@@ -427,7 +458,9 @@ class GameEngine {
       rerollCost: REROLL_COST,
       turnDurationMs: game.turnDurationMs,
       wordLength: game.secretWord?.word.length ?? null,
-      completedReason: game.completedReason
+      completedReason: game.completedReason,
+      guessedIds: [...game.guessedIds],
+      turnPoints: { ...game.turnPoints }
     };
   }
 

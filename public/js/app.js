@@ -122,7 +122,7 @@
 
     isCreator = room.creatorId === currentPlayerId;
     $('creator-note').textContent = isCreator
-      ? 'Sos el creador. Cuando estén todos, podés comenzar.'
+      ? 'Sos el creador. Podés comenzar desde 2 jugadores.'
       : 'Esperando a que el creador inicie la partida.';
 
     startButton.classList.toggle('hidden', !isCreator);
@@ -131,8 +131,10 @@
     $('lobby-status').textContent = room.status === 'PLAYING'
       ? '¡La partida está comenzando!'
       : canStart()
-        ? '¡Ya están todos! Podés comenzar.'
-        : 'Esperando al otro jugador...';
+        ? 'Ya podés comenzar, o esperar a que entren más.'
+        : room.players.filter(player => player.connected).length >= room.minPlayers
+          ? 'Esperando a que el creador comience...'
+          : 'Esperando más jugadores (mínimo 2)...';
 
     if (room.status === 'PLAYING') showScreen('game');
   }
@@ -490,6 +492,19 @@
     if (!isDrawing) {
       $('turn-result').classList.add('hidden');
     }
+
+    applyGuessedState();
+  }
+
+  function applyGuessedState() {
+    if (!currentGame || currentGame.status !== 'DRAWING' ||
+        !currentGame.guessedIds?.includes(currentPlayerId)) return;
+
+    $('letter-hints').textContent = '';
+    $('letter-hints').classList.add('hidden');
+    $('guessing-hint').querySelector('strong').textContent = '✅ ¡Adivinaste!';
+    $('guessing-hint').querySelector('span').textContent = 'Esperá a que termine el turno.';
+    $('guess-input').placeholder = 'Chat con quienes ya adivinaron...';
   }
 
   function startTimer(deadline) {
@@ -597,14 +612,11 @@
     $('letter-hints').classList.add('hidden');
 
     const result = $('turn-result');
-    const correct = data.reason === 'CORRECT_GUESS';
-    const answer = data.answer || 'Sin respuesta';
     const state = data.state;
+    const correct = data.reason === 'CORRECT_GUESS' || Boolean(state?.guessedIds?.length);
+    const answer = data.answer || 'Sin respuesta';
 
-    const isDrawer = state?.drawerId === currentPlayerId;
-    const earnedPoints = isDrawer
-      ? Number(data.drawerPoints ?? 0)
-      : Number(data.points ?? 0);
+    const earnedPoints = Number(state?.turnPoints?.[currentPlayerId] ?? 0);
 
     const updatedPlayer = state?.players.find(
       player => player.id === currentPlayerId
@@ -843,11 +855,19 @@
   window.multiplayer.on('game:letter-hint', data => {
     if (!data || typeof data.pattern !== 'string' || !currentGame ||
         data.gameId !== currentGame.id || currentGame.status !== 'DRAWING' ||
-        currentGame.drawerId === currentPlayerId) return;
+        currentGame.drawerId === currentPlayerId ||
+        currentGame.guessedIds?.includes(currentPlayerId)) return;
 
     const node = $('letter-hints');
     node.textContent = data.pattern;
     node.classList.remove('hidden');
+  });
+
+  window.multiplayer.on('game:player-guessed', data => {
+    if (!currentGame || data.gameId !== currentGame.id) return;
+    currentGame = { ...currentGame, players: data.players, guessedIds: data.guessedIds };
+    renderScores(currentGame);
+    applyGuessedState();
   });
 
   window.multiplayer.on('game:draw', data => {
