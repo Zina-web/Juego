@@ -1,6 +1,9 @@
 const crypto = require('node:crypto');
 const defaultWords = require('../data/words.json');
 
+const REROLL_COST = 10;
+const CHOOSE_TIME_MS = 30_000;
+
 const POINTS = Object.freeze({
   MAX: 100,
   MIN: 1,
@@ -147,6 +150,8 @@ class GameEngine {
       round: 1,
       drawerId: players[startingDrawerIndex].id,
       options: this.selectOptions(usedWordIds),
+      rerollUsed: false,
+      chooseDeadline: now + CHOOSE_TIME_MS,
       secretWord: null,
       deadline: null,
       turnStartedAt: null,
@@ -198,6 +203,16 @@ class GameEngine {
     return this.getPublicState(gameId);
   }
 
+  expireChoice({ gameId, turnIndex, now = Date.now() }) {
+    const game = this.games.get(gameId);
+
+    if (!game || game.status !== 'CHOOSING_WORD' || game.turnIndex !== turnIndex) return null;
+    if (!Array.isArray(game.options) || game.options.length === 0) return null;
+
+    const pick = game.options[Math.floor(Math.random() * game.options.length)];
+    return this.chooseWord({ gameId, playerId: game.drawerId, wordId: pick.id, now });
+  }
+
   getOptionsFor(gameId, playerId) {
     const game = this.getGame(gameId);
 
@@ -219,8 +234,17 @@ class GameEngine {
       throw this.error('NOT_DRAWER', 'Solo el dibujante puede cambiar las opciones.');
     }
 
+    if (game.rerollUsed) {
+      throw this.error('REROLL_USED', 'Ya cambiaste las palabras en este turno.');
+    }
+
+    const rerollPlayer = game.players.find(p => p.id === playerId);
     const excludedIds = new Set((game.options || []).map(option => option.id));
     game.options = this.selectOptions(game.usedWordIds, excludedIds);
+    game.rerollUsed = true;
+    if (rerollPlayer) {
+      rerollPlayer.score = (Number.isFinite(rerollPlayer.score) ? rerollPlayer.score : 0) - REROLL_COST;
+    }
 
     return game.options.map(option => ({ ...option }));
   }
@@ -373,6 +397,8 @@ class GameEngine {
     game.round = Math.floor(game.turnIndex / game.players.length) + 1;
     game.status = 'CHOOSING_WORD';
     game.options = this.selectOptions(game.usedWordIds);
+    game.rerollUsed = false;
+    game.chooseDeadline = Date.now() + CHOOSE_TIME_MS;
     game.secretWord = null;
     game.deadline = null;
     game.turnStartedAt = null;
@@ -396,6 +422,9 @@ class GameEngine {
       drawerId: game.drawerId,
       drawerName: game.players.find(player => player.id === game.drawerId)?.name,
       deadline: game.deadline,
+      chooseDeadline: game.status === 'CHOOSING_WORD' ? (game.chooseDeadline ?? null) : null,
+      rerollUsed: Boolean(game.rerollUsed),
+      rerollCost: REROLL_COST,
       turnDurationMs: game.turnDurationMs,
       wordLength: game.secretWord?.word.length ?? null,
       completedReason: game.completedReason

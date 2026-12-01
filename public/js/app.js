@@ -415,6 +415,12 @@
       : `Dibuja: ${game.drawerName}`;
 
     $('word-chooser').classList.toggle('hidden', !(choosing && isDrawer));
+    const rerollBtn = $('reroll-words');
+    if (rerollBtn) {
+      const cost = game.rerollCost ?? 10;
+      rerollBtn.textContent = game.rerollUsed ? '🔄 Ya cambiaste las palabras' : `🔄 Otras palabras (−${cost} puntos)`;
+      rerollBtn.disabled = Boolean(game.rerollUsed);
+    }
     $('secret-word-panel').classList.toggle('hidden', !(isDrawing && isDrawer));
     $('guessing-hint').classList.toggle(
       'hidden',
@@ -457,6 +463,9 @@
 
     if (game.deadline && isDrawing) {
       startTimer(game.deadline);
+    } else if (choosing && game.chooseDeadline) {
+      stopTimer();
+      startTimer(game.chooseDeadline);
     } else {
       stopTimer();
       $('game-timer').textContent = game.status === 'FINISHED' ? '✓' : '—';
@@ -519,7 +528,7 @@
     pendingGameOptions = null;
     const container = $('word-options');
     container.replaceChildren();
-    $('reroll-words').disabled = false;
+    $('reroll-words').disabled = Boolean(currentGame && currentGame.rerollUsed);
 
     data.options.forEach(option => {
       const button = document.createElement('button');

@@ -191,12 +191,14 @@ function createWebSocket(io, options = {}) {
 
     if (timers.turn) clearTimeout(timers.turn);
     if (timers.advance) clearTimeout(timers.advance);
+    if (timers.choose) clearTimeout(timers.choose);
     if (timers.hints) clearTimeout(timers.hints);
 
     gameTimers.delete(gameId);
   }
 
   function notifyDrawerOptions(gameId) {
+    scheduleChooseTimer(gameId);
     const state = gameEngine.getPublicState(gameId);
     const options = gameEngine.getOptionsFor(gameId, state.drawerId);
 
@@ -282,6 +284,44 @@ function createWebSocket(io, options = {}) {
     }
 
     scheduleNext();
+  }
+
+  function scheduleChooseTimer(gameId) {
+    const game = gameEngine.games.get(gameId);
+    if (!game || game.status !== 'CHOOSING_WORD' || !game.chooseDeadline) return;
+
+    const timers = gameTimers.get(gameId) || {};
+    if (timers.choose) clearTimeout(timers.choose);
+
+    const turnIndex = game.turnIndex;
+    timers.choose = setTimeout(() => {
+      try {
+        const state = gameEngine.expireChoice({ gameId, turnIndex });
+        if (!state) return;
+
+        const secret = gameEngine.getSecretWordFor(gameId, state.drawerId);
+        for (const session of sessions.values()) {
+          if (secret && session.code === state.roomCode && session.playerId === state.drawerId) {
+            io.to(session.socketId).emit('game:secret', { gameId, ...secret });
+            break;
+          }
+        }
+
+        io.to(`room:${state.roomCode}`).emit('game:chat-message', {
+          playerId: null,
+          name: 'Aviso',
+          message: 'Se acabó el tiempo: se eligió una palabra al azar'
+        });
+        broadcastGame(gameId);
+        scheduleTurnTimer(gameId);
+        scheduleLetterHints(gameId);
+      } catch (error) {
+        // Si el turno cambió mientras tanto, no hay nada que hacer.
+      }
+    }, Math.max(0, game.chooseDeadline - Date.now()));
+
+    timers.choose.unref?.();
+    gameTimers.set(gameId, timers);
   }
 
   function scheduleTurnTimer(gameId) {
@@ -555,6 +595,17 @@ function createWebSocket(io, options = {}) {
           gameId,
           playerId: socket.data.playerId
         });
+
+        {
+          const rs = gameEngine.getPublicState(gameId);
+          const rp = rs.players.find(p => p.id === socket.data.playerId);
+          io.to(`room:${rs.roomCode}`).emit('game:chat-message', {
+            playerId: null,
+            name: 'Aviso',
+            message: `${rp ? rp.name : 'El dibujante'} cambió de palabra (−${rs.rerollCost} puntos)`
+          });
+          broadcastGame(gameId);
+        }
 
         sendSuccess(callback, {});
         notifyDrawerOptions(gameId);
